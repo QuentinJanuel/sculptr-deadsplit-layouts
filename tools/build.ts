@@ -5,6 +5,7 @@
  *   layouts/index.json   every layout: key, title, game, bosses, support, authors
  *   icons/**             the attack icons
  *   index.html           the list of supported games
+ *   404.html             so a missing layout is a real 404 (without it Pages answers 200 with index.html)
  *   _headers             CORS and caching (Cloudflare Pages reads it)
  *
  * Refuses to build when a layout fails the checks.
@@ -116,6 +117,7 @@ if (import.meta.filename === process.argv[1]) {
   entries.sort((a, b) => a.game.title.localeCompare(b.game.title, "en", { sensitivity: "base" }));
   writeFileSync(path.join(dist, "layouts", "index.json"), JSON.stringify(entries));
   writeFileSync(path.join(dist, "index.html"), page(entries));
+  writeFileSync(path.join(dist, "404.html"), "<!doctype html><title>Not found</title><p>Not found.</p>");
   writeFileSync(path.join(dist, "_headers"), HEADERS);
   console.log(`built dist/: ${entries.length} layouts`);
 }
