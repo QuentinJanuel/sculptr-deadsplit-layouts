@@ -1,0 +1,410 @@
+{
+  "title": "I Wanna Night Circus",
+  "game": {
+    "title": "I wanna Night Circus",
+    "archiveId": 12415
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna Night Circus\"",
+  "bosses": [
+    {
+      "name": "Night Circus",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 141
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 18.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 18.5
+          }
+        },
+        {
+          "name": "Center Star",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 30.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 30.5
+          }
+        },
+        {
+          "name": "Stopping Fruit",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39.2
+          }
+        },
+        {
+          "name": "Circle Pattern",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 46,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 46
+          }
+        },
+        {
+          "name": "RNG From Above",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 53.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 53.5
+          }
+        },
+        {
+          "name": "Red Blue and Yellow",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58.5
+          }
+        },
+        {
+          "name": "Fuck this attack",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 63,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 63
+          }
+        },
+        {
+          "name": "White Fruit Thing",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 73.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 73.5
+          }
+        },
+        {
+          "name": "Stars + Pattern",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 84,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 84
+          }
+        },
+        {
+          "name": "Three Trials",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 93.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 93.5
+          }
+        },
+        {
+          "name": "Fruit Pattern",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 112,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 112
+          }
+        },
+        {
+          "name": "Circles and Lines",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 126.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 126.5
+          }
+        },
+        {
+          "name": "Red Star Thing",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 135.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 135.5
+          }
+        },
+        {
+          "name": "Corner Circles",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 145.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 145.9
+          }
+        },
+        {
+          "name": "It's Lunatic Time",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 156,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 156
+          }
+        },
+        {
+          "name": "Water RNG From Below",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 167.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 167.5
+          }
+        },
+        {
+          "name": "Red RNG",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 179,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 179
+          }
+        },
+        {
+          "name": "Top platform RNG",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 188.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 188.5
+          }
+        },
+        {
+          "name": "What the fuck",
+          "icon": "WutFace.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 197.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 197.3
+          }
+        },
+        {
+          "name": "Aimed Fruit",
+          "icon": "WutFace.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 204.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 204.5
+          }
+        },
+        {
+          "name": "Ending RNG",
+          "icon": "WutFace.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 220,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 220
+          }
+        }
+      ]
+    }
+  ]
+}

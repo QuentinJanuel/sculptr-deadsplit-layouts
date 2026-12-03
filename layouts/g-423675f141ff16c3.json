@@ -1,0 +1,540 @@
+{
+  "title": "Happy Fantazma",
+  "game": {
+    "title": "Happy Fantazma",
+    "archiveId": 930
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"Happy Fantazma\"",
+  "bosses": [
+    {
+      "name": "Happy Fantazma",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 164
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Verse 1",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 117.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 117.5
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Intro",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 10.9
+              }
+            },
+            {
+              "name": "Up Cherry",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 16,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 16
+              }
+            },
+            {
+              "name": "Down Cherry",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 22.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 22.3
+              }
+            },
+            {
+              "name": "Spinning 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 27,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 27
+              }
+            },
+            {
+              "name": "Spinning 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 32.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 32.1
+              }
+            },
+            {
+              "name": "Circles & Remains 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 42.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 42.9
+              }
+            },
+            {
+              "name": "Lines 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 48,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 48
+              }
+            },
+            {
+              "name": "Gathering & Falling 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 53.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 53.3
+              }
+            },
+            {
+              "name": "White Circle 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 64,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 64
+              }
+            },
+            {
+              "name": "White Circle 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 74.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 74.9
+              }
+            },
+            {
+              "name": "Rising 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 80,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 80
+              }
+            },
+            {
+              "name": "Dropping 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 85.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 85.4
+              }
+            },
+            {
+              "name": "Paused Circles",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 85.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 85.4
+              }
+            },
+            {
+              "name": "Interlude",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 106.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 106.5
+              }
+            },
+            {
+              "name": "Rainbow Corner",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 117.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 117.5
+              }
+            }
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 194.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 194.4
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Left Cherry",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 123,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 123
+              }
+            },
+            {
+              "name": "Right Cherry",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 129.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 129.3
+              }
+            },
+            {
+              "name": "Spinning 3",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 134,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 134
+              }
+            },
+            {
+              "name": "Spinning 4",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 138.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 138.9
+              }
+            },
+            {
+              "name": "Circles & Remains 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 149.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 149.3
+              }
+            },
+            {
+              "name": "Lines 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 154.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 154.8
+              }
+            },
+            {
+              "name": "Gathering & Falling 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 160,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 160
+              }
+            },
+            {
+              "name": "White Circle 3",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 170.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 170.8
+              }
+            },
+            {
+              "name": "Rising 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 176.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 176.1
+              }
+            },
+            {
+              "name": "Dropping 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 181.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 181.2
+              }
+            },
+            {
+              "name": "Don't Choke",
+              "icon": "BibleThump.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 194.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 194.4
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

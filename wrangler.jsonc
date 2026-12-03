@@ -1,0 +1,8 @@
+{
+  // Cloudflare Pages, static only: https://sculptr-deadsplit-layouts.pages.dev. `npm run build`
+  // fills dist/; dist/_headers sets CORS and caching.
+  "name": "sculptr-deadsplit-layouts",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-12-01",
+  "send_metrics": false
+}

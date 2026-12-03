@@ -1,0 +1,294 @@
+{
+  "title": "I Wanna Sunspike",
+  "game": {
+    "title": "I wanna Sunspike",
+    "archiveId": 13844
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna Sunspike\"",
+  "bosses": [
+    {
+      "name": "IA",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 188
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "First Verse",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 86.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 86.5
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Intro",
+              "icon": "FruitViolet.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 24.7,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 24.7
+              }
+            },
+            {
+              "name": "Diagonal Fruit",
+              "icon": "FruitGreen.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 45.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 45.5
+              }
+            },
+            {
+              "name": "Star Pattern",
+              "icon": "FruitYellow.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 66.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 66.5
+              }
+            },
+            {
+              "name": "Purple Flower",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 73.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 73.5
+              }
+            },
+            {
+              "name": "Grey Bounces",
+              "icon": "FruitGrey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 86.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 86.5
+              }
+            }
+          ]
+        },
+        {
+          "name": "Second Verse",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 167,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 167
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Outline Fruit",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 117,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 117
+              }
+            },
+            {
+              "name": "Butterflies",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 128,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 128
+              }
+            },
+            {
+              "name": "Hearts",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 142,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 142
+              }
+            },
+            {
+              "name": "Random Bursts",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 148,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 148
+              }
+            }
+          ]
+        },
+        {
+          "name": "Targeted Bursts",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 179.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 179.6
+          }
+        },
+        {
+          "name": "Infinite Jump",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 188.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 188.5
+          }
+        },
+        {
+          "name": "The Sphere",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 209,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 209
+          }
+        }
+      ]
+    }
+  ]
+}

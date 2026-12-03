@@ -1,0 +1,163 @@
+{
+  "title": "I wanna be the 2006",
+  "game": {
+    "title": "I wanna be the 2006",
+    "archiveId": 1952
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the 2006\"",
+  "bosses": [
+    {
+      "name": "2006",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 159
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 159
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Intro Bursts",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 13.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 13.6
+          }
+        },
+        {
+          "name": "Center RNG",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 26.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 26.5
+          }
+        },
+        {
+          "name": "Spikes Go WEE",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 49.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 49.2
+          }
+        },
+        {
+          "name": "Spike Pattern",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 70.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 70.8
+          }
+        },
+        {
+          "name": "Random 360 Chaos",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 81.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 81.8
+          }
+        },
+        {
+          "name": "Random 360 Chaos Air Version",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 104.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 104.5
+          }
+        },
+        {
+          "name": "Spikes Go Double WEE",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 128.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 128.6
+          }
+        }
+      ]
+    }
+  ]
+}

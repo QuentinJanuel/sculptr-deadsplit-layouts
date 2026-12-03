@@ -1,0 +1,5630 @@
+{
+  "title": "I Wanna Kill The Kamilia 3",
+  "game": {
+    "title": "I Wanna Kill The Kamilia 3",
+    "archiveId": 11510
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna Kill The Kamilia 3\"",
+  "bosses": [
+    {
+      "name": "Flandre Scarlet",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 559
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 560
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "freeze": 0.8,
+      "attacks": [
+        {
+          "name": "Bad Spawn",
+          "icon": "Flandre/BadSpawn.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 11,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 11
+          }
+        },
+        {
+          "name": "Red Cherry",
+          "icon": "Flandre/RedFruit.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 17.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 17.4
+          }
+        },
+        {
+          "name": "Rumia",
+          "icon": "Flandre/RumiaBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 26,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 26
+          }
+        },
+        {
+          "name": "Crazy Spike",
+          "icon": "Flandre/CrazySpike.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39
+          }
+        },
+        {
+          "name": "Darkness",
+          "icon": "Flandre/DarkHead.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58.5
+          }
+        },
+        {
+          "name": "Mush Mush",
+          "icon": "Flandre/Mush.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 71.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 71.5
+          }
+        },
+        {
+          "name": "Hat Witch",
+          "icon": "Flandre/Hat.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 79,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 79
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "Flandre/Final.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 561,
+              "delay": 1
+            }
+          ]
+        },
+        {
+          "name": "Punishment",
+          "icon": "Flandre/BlackCherry.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 19,
+            "delay": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Shine & Bright",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 583
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 584
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "First Phase",
+          "icon": "ShineBright/Bright.png",
+          "start": [
+            {
+              "type": "BossStart",
+              "delay": 0.05
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange CirnoSwitchValue",
+              "delay": 1
+            }
+          ]
+        },
+        {
+          "name": "Cirno",
+          "icon": "ShineBright/CirnoBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 7.7,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 7.7
+          }
+        },
+        {
+          "name": "Wind Witch",
+          "icon": "ShineBright/Wind.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 8.3,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 8.3
+          }
+        },
+        {
+          "name": "No",
+          "icon": "ShineBright/WhateverHerNameIs.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 8,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 8
+          }
+        },
+        {
+          "name": "Dice Roll1",
+          "display": "Dice Roll",
+          "icon": "ShineBright/Dice1.png",
+          "start": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange ViewY"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange ViewY"
+            }
+          ]
+        },
+        {
+          "name": "Second Phase",
+          "icon": "ShineBright/Shine.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 585
+            }
+          ]
+        },
+        {
+          "name": "AAAAAA",
+          "icon": "ShineBright/AAA.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange ViewY"
+            }
+          ],
+          "bar": {
+            "seconds": 25
+          }
+        },
+        {
+          "name": "Dice Roll2",
+          "display": "Dice Roll",
+          "icon": "ShineBright/Dice2.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange ViewY"
+            }
+          ]
+        },
+        {
+          "name": "Third Phase",
+          "icon": "ShineBright/ShineBright.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange ShineBrightHP2"
+            }
+          ]
+        },
+        {
+          "name": "Nein Nein Nein",
+          "icon": "ShineBright/Dice9.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd",
+              "delay": 12
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Guy",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 608
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 609
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro Patterns",
+          "icon": "TheGuy/Fire.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 23,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 23
+          }
+        },
+        {
+          "name": "Screen Flip",
+          "icon": "TheGuy/Poniko.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 32,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 32
+          }
+        },
+        {
+          "name": "Kracko",
+          "icon": "TheGuy/Kracko.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 40,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 40
+          }
+        },
+        {
+          "name": "Tiny Bones",
+          "icon": "TheGuy/GuyGlass.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58.5
+          }
+        },
+        {
+          "name": "The Scythe",
+          "icon": "TheGuy/Scythe.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 68,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 68
+          }
+        },
+        {
+          "name": "Justice Demon",
+          "icon": "TheGuy/Sieg.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 611
+            }
+          ],
+          "bar": {
+            "seconds": 15
+          }
+        },
+        {
+          "name": "B E N Z E N",
+          "icon": "TheGuy/Rin.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 133,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 133
+          }
+        },
+        {
+          "name": "Pre Final Patterns",
+          "icon": "TheGuy/Star.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 148,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 148
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "TheGuy/SunFire.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange TheGuyHP",
+              "delay": 2
+            }
+          ]
+        },
+        {
+          "name": "Gun",
+          "icon": "TheGuy/ConsiderIt.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Piano",
+      "show": [
+        {
+          "type": "Room",
+          "value": 634
+        },
+        {
+          "type": "GameSave",
+          "room": 633,
+          "right": 250,
+          "bottom": 400
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 634
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Pre-Invert",
+          "icon": "Piano/CyanKey.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 65.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 65.5,
+            "delay": 2
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Early Attacks",
+              "icon": "Piano/BlueKey.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 20,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 20,
+                "delay": 2
+              }
+            },
+            {
+              "name": "Spinning Attack",
+              "icon": "Piano/GreenKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 28,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 28
+              }
+            },
+            {
+              "name": "Fast Attack",
+              "icon": "Piano/YellowKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 37,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 37
+              }
+            },
+            {
+              "name": "Easy Stuff",
+              "icon": "Piano/CyanKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 56,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 56
+              }
+            },
+            {
+              "name": "Fountain",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 65.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 65.5
+              }
+            }
+          ]
+        },
+        {
+          "name": "Invert to Slow",
+          "icon": "Piano/BlueKey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 104,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 104
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Invert",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 76,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 76
+              }
+            },
+            {
+              "name": "Circles",
+              "icon": "Piano/GreenKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 81.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 81.5
+              }
+            },
+            {
+              "name": "Yellow Stream",
+              "icon": "Piano/YellowKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 87.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 87.5
+              }
+            },
+            {
+              "name": "Triple Piano",
+              "icon": "Piano/CyanKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 89.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 89.5
+              }
+            },
+            {
+              "name": "Please",
+              "icon": "Piano/BlueKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 104,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 104
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slow",
+          "icon": "Piano/YellowKey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 168,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 168
+          }
+        },
+        {
+          "name": "Red/Blue",
+          "icon": "Piano/RedKey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 177.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 177.5
+          }
+        },
+        {
+          "name": "Curving",
+          "icon": "Piano/GreenKey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 183,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 183
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "Piano/CyanKey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 7.7
+          }
+        }
+      ]
+    },
+    {
+      "name": "Emperor Miku",
+      "show": [
+        {
+          "type": "Room",
+          "value": 636
+        },
+        {
+          "type": "GameSave",
+          "room": 633,
+          "left": 250,
+          "right": 550,
+          "bottom": 400
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 636
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "freeze": 4.4,
+      "attacks": [
+        {
+          "name": "Pattern",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "BossStart",
+              "delay": 0.1
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Count to 15",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Lines",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Grey Circles",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Fruit Waves",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Final",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dotkid Miku",
+      "show": [
+        {
+          "type": "Room",
+          "value": 635
+        },
+        {
+          "type": "GameSave",
+          "room": 633,
+          "left": 550
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 635
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Pattern",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 16,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 16,
+            "delay": 2.4
+          }
+        },
+        {
+          "name": "Stay in The Middle",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 29,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 29
+          }
+        },
+        {
+          "name": "Three Circles",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 31,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 31
+          }
+        },
+        {
+          "name": "Red/Blue",
+          "icon": "FruitRedBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 46,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 46
+          }
+        },
+        {
+          "name": "Impossible",
+          "icon": "KidHead.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 55,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 55
+          }
+        },
+        {
+          "name": "Grey Burst",
+          "icon": "FruitGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 57.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 57.5
+          }
+        },
+        {
+          "name": "Elevating Fruit",
+          "icon": "RevKidHead.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 66,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 66
+          }
+        },
+        {
+          "name": "Triple Color Burst",
+          "icon": "KappaPride.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 68.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 68.4
+          }
+        },
+        {
+          "name": "Outrage",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 91.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 91.5
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "Colonel",
+      "show": [
+        {
+          "type": "Room",
+          "value": 637
+        },
+        {
+          "type": "GameSave",
+          "room": 633,
+          "left": 250,
+          "top": 400,
+          "right": 550
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 637
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "Colonel/Intro.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 7,
+            "delay": 2.6
+          }
+        },
+        {
+          "name": "First Attack",
+          "icon": "Colonel/First.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 29,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 29
+          }
+        },
+        {
+          "name": "Dots",
+          "icon": "Colonel/Dots.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 47,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 47
+          }
+        },
+        {
+          "name": "Green Seeds",
+          "icon": "Colonel/Seeds.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58
+          }
+        },
+        {
+          "name": "Blue Arrows",
+          "icon": "Colonel/Arrows.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 75.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 75.5
+          }
+        },
+        {
+          "name": "Curving",
+          "icon": "Colonel/Curving.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 95.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 95.5
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "Colonel/Final.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 124,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 124
+          }
+        },
+        {
+          "name": "Platform",
+          "icon": "Colonel/Platform.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Next Stage",
+      "show": [
+        {
+          "type": "Room",
+          "value": 639
+        },
+        {
+          "type": "GameSave",
+          "room": 638
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 639
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "NextStage/FruitPink.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 50,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 50
+          }
+        },
+        {
+          "name": "Vocals",
+          "icon": "NextStage/FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "exclude": 639
+            }
+          ],
+          "bar": {
+            "seconds": 45
+          }
+        },
+        {
+          "name": "Sticky Keys",
+          "icon": "NextStage/StickyKeys.png",
+          "start": [
+            {
+              "type": "Room",
+              "value": 641,
+              "delay": 0.1
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "exclude": 641
+            }
+          ],
+          "bar": {
+            "seconds": 21
+          }
+        },
+        {
+          "name": "Big Kid",
+          "icon": "NextStage/BigKid.png",
+          "start": [
+            {
+              "type": "Room",
+              "value": 646,
+              "delay": 0.1
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "exclude": 646
+            }
+          ],
+          "bar": {
+            "seconds": 21
+          }
+        },
+        {
+          "name": "Solgryn",
+          "icon": "NextStage/Solgryn.png",
+          "start": [
+            {
+              "type": "Room",
+              "value": 645,
+              "delay": 0.1
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 640
+            }
+          ],
+          "bar": {
+            "seconds": 20
+          }
+        },
+        {
+          "name": "Sphere",
+          "icon": "NextStage/SphereBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 29.8,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 29.8
+          }
+        },
+        {
+          "name": "Growing Fruit",
+          "icon": "NextStage/FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "exclude": 640
+            }
+          ],
+          "bar": {
+            "seconds": 14.5
+          }
+        },
+        {
+          "name": "The Guy",
+          "icon": "NextStage/SpaceInvader.png",
+          "start": [
+            {
+              "type": "Room",
+              "value": 642,
+              "delay": 0.1
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "exclude": 642
+            }
+          ],
+          "bar": {
+            "seconds": 21
+          }
+        },
+        {
+          "name": "Geezer",
+          "icon": "NextStage/Geezer.png",
+          "start": [
+            {
+              "type": "Room",
+              "value": 644,
+              "delay": 0.1
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "exclude": 644
+            }
+          ],
+          "bar": {
+            "seconds": 21
+          }
+        },
+        {
+          "name": "Influka",
+          "icon": "NextStage/Ariel.png",
+          "start": [
+            {
+              "type": "Room",
+              "value": 643
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 17,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 17
+          }
+        },
+        {
+          "name": "Final Burst",
+          "icon": "NextStage/FruitGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 7
+          }
+        }
+      ]
+    },
+    {
+      "name": "LunarMagic",
+      "show": [
+        {
+          "type": "Room",
+          "value": 655
+        },
+        {
+          "type": "GameSave",
+          "room": 654
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 655
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "First Attacks",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 20.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 20.3,
+            "delay": 1.5
+          }
+        },
+        {
+          "name": "The Upstream",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 27.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 27.3
+          }
+        },
+        {
+          "name": "Fruit Six",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 34.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 34.5
+          }
+        },
+        {
+          "name": "Green Lines",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39.9
+          }
+        },
+        {
+          "name": "Zig Zag",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 49.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 49.5
+          }
+        },
+        {
+          "name": "Curving",
+          "icon": "FruitGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58
+          }
+        },
+        {
+          "name": "Flower",
+          "icon": "FruitAzure.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 71.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 71.6
+          }
+        },
+        {
+          "name": "Big Fruit Bursts",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 86.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 86.5
+          }
+        },
+        {
+          "name": "Pre Final Patterns",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 95,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 95
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "end": 107
+          }
+        }
+      ]
+    },
+    {
+      "name": "Doruppi",
+      "show": [
+        {
+          "type": "Room",
+          "value": 661
+        },
+        {
+          "type": "GameSave",
+          "room": 660
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 661
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "Doruppi/FruitGrey.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 14,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 14,
+            "delay": 1
+          }
+        },
+        {
+          "name": "RNG Stage 1",
+          "icon": "Doruppi/FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 27,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 27
+          }
+        },
+        {
+          "name": "Stars and Circles",
+          "icon": "Doruppi/FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 67,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 67
+          }
+        },
+        {
+          "name": "RNG Stage 2",
+          "icon": "Doruppi/FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 75.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 75.5
+          }
+        },
+        {
+          "name": "Flowers and Fans",
+          "icon": "Doruppi/FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 126,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 126
+          }
+        },
+        {
+          "name": "Mikus",
+          "icon": "Doruppi/MikuAd.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 157,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 157
+          }
+        },
+        {
+          "name": "Polygons and Lines",
+          "icon": "Doruppi/FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 183.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 183.3
+          }
+        },
+        {
+          "name": "RNG Stage 3",
+          "icon": "Doruppi/MikuMain.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 194,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 194
+          }
+        },
+        {
+          "name": "Shapes and Chokes",
+          "icon": "Doruppi/FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "end": 201
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cyber",
+      "show": [
+        {
+          "type": "Room",
+          "value": 667
+        },
+        {
+          "type": "GameSave",
+          "room": 666
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 667
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Memes You Hard",
+          "icon": "Cyber/RedArrows.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 13.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 13.5,
+            "delay": 3
+          }
+        },
+        {
+          "name": "Highschool Hentai",
+          "icon": "Cyber/RedBlueOrbs.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 22,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 22
+          }
+        },
+        {
+          "name": "Ouija Hype",
+          "icon": "Cyber/RedBlueBullets.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39
+          }
+        },
+        {
+          "name": "Like This",
+          "icon": "NotLikeThis.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 57,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 57
+          }
+        },
+        {
+          "name": "Bouncy Balls",
+          "icon": "Cyber/RedBall.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 65,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 65
+          }
+        },
+        {
+          "name": "Disco Jump",
+          "icon": "Cyber/Outrage.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 74,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 74
+          }
+        },
+        {
+          "name": "The Spiral",
+          "icon": "Cyber/SpiralLines.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 86,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 86
+          }
+        },
+        {
+          "name": "Bad Setup",
+          "icon": "Cyber/RedBlueSeeds.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 93,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 93
+          }
+        },
+        {
+          "name": "Spooky Shiny Ghost",
+          "icon": "Cyber/GhostBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 109,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 109
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "Cyber/Cyber.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "end": 118
+          }
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "show": [
+        {
+          "type": "Room",
+          "value": 669
+        },
+        {
+          "type": "GameSave",
+          "room": 668
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 669
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "Gradius/Gradius.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 126,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 126
+          }
+        },
+        {
+          "name": "Moon Rainbow",
+          "icon": "Gradius/MoonRainbow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 26,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 26
+          }
+        },
+        {
+          "name": "Moon Stars",
+          "icon": "Gradius/MoonStar.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 9,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 9
+          }
+        },
+        {
+          "name": "Meteors",
+          "icon": "Gradius/Meteor.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 4,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 4
+          }
+        },
+        {
+          "name": "Lazers",
+          "icon": "Gradius/MoonLazer.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 10,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 10
+          }
+        },
+        {
+          "name": "Screen Flip",
+          "icon": "Gradius/GradiusFlip.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange View1Visible"
+            }
+          ],
+          "bar": {
+            "seconds": 15
+          }
+        },
+        {
+          "name": "Space Kamilia",
+          "icon": "Kamilia/Moon.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 82,
+            "delay": 19
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kamilia",
+      "show": [
+        {
+          "type": "Room",
+          "value": 715
+        },
+        {
+          "type": "GameSave",
+          "room": 714,
+          "left": 2000
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 715
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 720
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "First Phase",
+          "icon": "Kamilia/KamiliaP1.png",
+          "start": [
+            {
+              "type": "BossStart",
+              "delay": 1
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange KamiliaHP1"
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Bombs",
+              "icon": "Kamilia/Bomb.png",
+              "start": [
+                {
+                  "type": "BossStart",
+                  "delay": 1.7
+                },
+                {
+                  "type": "AttackEnd",
+                  "attack": "Circles"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 2.8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 2.8
+              },
+              "looping": true
+            },
+            {
+              "name": "Lazers",
+              "icon": "Kamilia/Lazer.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8.5,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8.5
+              },
+              "looping": true
+            },
+            {
+              "name": "Red/Blue Pattern",
+              "icon": "Kamilia/RedBlast.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 5,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 5
+              },
+              "looping": true
+            },
+            {
+              "name": "Moons",
+              "icon": "Kamilia/Moon.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 6.5,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 6.5
+              },
+              "looping": true
+            },
+            {
+              "name": "Bigger Bombs",
+              "icon": "Kamilia/BigBomb.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 7,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 7
+              },
+              "looping": true
+            },
+            {
+              "name": "Red/Blue RNG",
+              "icon": "Kamilia/BlueBlast.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 7.5,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 7.5
+              },
+              "looping": true
+            },
+            {
+              "name": "Circles",
+              "icon": "Kamilia/BlueStar.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 3.4,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 3.4
+              },
+              "looping": true
+            }
+          ]
+        },
+        {
+          "name": "Second Phase",
+          "icon": "Kamilia/KamiliaP2.png",
+          "start": [
+            {
+              "type": "Room",
+              "value": 716,
+              "delay": 0.5
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 717
+            }
+          ],
+          "bar": {
+            "seconds": 83
+          },
+          "attacks": [
+            {
+              "name": "Aqua",
+              "icon": "Kamilia/Aqua.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Darkness",
+              "icon": "Kamilia/Darkness.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Earth",
+              "icon": "Kamilia/Earth.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Flame",
+              "icon": "Kamilia/Flame.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Frozen",
+              "icon": "Kamilia/Frozen.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Insanity",
+              "icon": "Kamilia/Insanity.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Insects",
+              "icon": "Kamilia/Insects.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Miracle",
+              "icon": "Kamilia/Miracle.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Rainbow",
+              "icon": "Kamilia/Rainbow.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            },
+            {
+              "name": "Wind",
+              "icon": "Kamilia/Wind.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Both"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8
+              }
+            }
+          ]
+        },
+        {
+          "name": "Final Phase",
+          "icon": "Kamilia/KamiliaP3.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd",
+              "delay": 0.2
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Purple Bullets",
+              "icon": "Kamilia/PurpleArrow.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14
+              }
+            },
+            {
+              "name": "Geometry",
+              "icon": "Kamilia/Geometry.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 13,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 13
+              }
+            },
+            {
+              "name": "Curving Diamonds",
+              "icon": "Kamilia/Diamond.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 25,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 25
+              }
+            },
+            {
+              "name": "Bullet Hell",
+              "icon": "Kamilia/PurpleStar.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 21,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 21
+              }
+            },
+            {
+              "name": "Scratches",
+              "icon": "Kamilia/Miracle.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 24,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 24
+              }
+            },
+            {
+              "name": "Final",
+              "icon": "Kamilia/FinalArrow.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 25,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 25
+              }
+            },
+            {
+              "name": "DO IT",
+              "icon": "SwiftRage.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Destination",
+      "show": [
+        {
+          "type": "Room",
+          "value": 697
+        },
+        {
+          "type": "GameSave",
+          "room": 698
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 697,
+          "delay": 3.5
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "freeze": 3,
+      "attacks": [
+        {
+          "name": "Blue",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange DestinationPhase"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "looping": true,
+          "attacks": [
+            {
+              "name": "Blue I",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange DestinationBlueHp"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            },
+            {
+              "name": "Blue II",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Conditional"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 12,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 12
+              },
+              "looping": true
+            },
+            {
+              "name": "Blue III",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Conditional"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            }
+          ]
+        },
+        {
+          "name": "Purple",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange DestinationPhase"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "looping": true,
+          "attacks": [
+            {
+              "name": "Purple I",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange DestinationPurpleHp"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            },
+            {
+              "name": "Purple II",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Conditional"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            },
+            {
+              "name": "Purple III",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Conditional"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            }
+          ]
+        },
+        {
+          "name": "Red",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange DestinationPhase"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "looping": true,
+          "attacks": [
+            {
+              "name": "Red I",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange DestinationRedHp"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            },
+            {
+              "name": "Red II",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Conditional"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            },
+            {
+              "name": "Red III",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Conditional"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            }
+          ]
+        },
+        {
+          "name": "Yellow",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange DestinationPhase"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "looping": true,
+          "attacks": [
+            {
+              "name": "Yellow I",
+              "icon": "FruitYellow.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange DestinationYellowHp"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            },
+            {
+              "name": "Yellow II",
+              "icon": "FruitYellow.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Conditional"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            },
+            {
+              "name": "Yellow III",
+              "icon": "FruitYellow.png",
+              "start": [
+                {
+                  "type": "Unsupported",
+                  "what": "Conditional"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ],
+              "looping": true
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "icon": "Destination/Face.png",
+          "start": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange DestinationPhase"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nue",
+      "show": [
+        {
+          "type": "Room",
+          "value": 699
+        },
+        {
+          "type": "GameSave",
+          "room": 700
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 699
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Easy Vortex",
+          "icon": "Nue/Icicle.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Red Blobs",
+          "icon": "Nue/RedBlob.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Hard Vortex",
+          "icon": "Nue/RedVortex.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Blue Sun",
+          "icon": "Nue/BlueBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Slow Circles",
+          "icon": "Nue/RedBall.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Targeted Balls",
+          "icon": "Nue/RedBlueSquare.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Fast Circles",
+          "icon": "Nue/TwoRedBullets.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "UFO",
+          "icon": "Nue/UFO.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Side Balls",
+          "icon": "Nue/RedBlueBullets.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Laser Pattern",
+          "icon": "Nue/Laser.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Cards",
+          "icon": "Nue/Cards.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange NuePhase"
+            }
+          ]
+        },
+        {
+          "name": "Red Bullets",
+          "icon": "Nue/RedBullets.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gravity Man",
+      "show": [
+        {
+          "type": "Room",
+          "value": 701
+        },
+        {
+          "type": "GameSave",
+          "room": 703
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 701
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Nothing",
+          "icon": "GravityMan/FaceRed.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange GravityManHp1"
+            }
+          ]
+        },
+        {
+          "name": "Blades",
+          "icon": "GravityMan/Blade.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange GravityManHp1"
+            }
+          ]
+        },
+        {
+          "name": "Rocks",
+          "icon": "GravityMan/Meteor.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange GravityManHp1"
+            }
+          ]
+        },
+        {
+          "name": "Peanuts",
+          "icon": "GravityMan/Peanut.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 702,
+              "delay": 0.2
+            }
+          ]
+        },
+        {
+          "name": "EVERYTHING",
+          "icon": "GravityMan/FaceGold.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange GravityManHp2"
+            }
+          ]
+        },
+        {
+          "name": "Choke",
+          "icon": "LUL.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Koala",
+      "show": [
+        {
+          "type": "Room",
+          "value": 681
+        },
+        {
+          "type": "GameSave",
+          "room": 680
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 681
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "FruitLightGrey.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 33.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 33.9,
+            "delay": 3
+          }
+        },
+        {
+          "name": "Vortex",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 49.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 49.5
+          }
+        },
+        {
+          "name": "Fruit Shapes",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 80.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 80.5
+          }
+        },
+        {
+          "name": "First Chorus",
+          "icon": "Koala/LeekMiku.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 96,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 96
+          }
+        },
+        {
+          "name": "Loops and Stuff",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 127,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 127
+          }
+        },
+        {
+          "name": "Second Chorus",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 143.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 143.5
+          }
+        },
+        {
+          "name": "Chaotic Fruit",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 175,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 175
+          }
+        },
+        {
+          "name": "Red Miku",
+          "icon": "Koala/RedMiku.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 206.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 206.5
+          }
+        },
+        {
+          "name": "Final Bursts",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "end": 225
+          }
+        }
+      ]
+    },
+    {
+      "name": "Piano Ex",
+      "show": [
+        {
+          "type": "Room",
+          "value": 745
+        },
+        {
+          "type": "GameSave",
+          "room": 707,
+          "right": 250,
+          "bottom": 400
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 745
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Pre-Invert",
+          "icon": "Piano/CyanKey.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 65.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 65.5,
+            "delay": 2
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Early Attacks",
+              "icon": "Piano/BlueKey.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 20,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 20,
+                "delay": 2
+              }
+            },
+            {
+              "name": "Spinning Attack",
+              "icon": "Piano/GreenKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 28,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 28
+              }
+            },
+            {
+              "name": "Fast Attack",
+              "icon": "Piano/YellowKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 37,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 37
+              }
+            },
+            {
+              "name": "Easy Stuff",
+              "icon": "Piano/CyanKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 56,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 56
+              }
+            },
+            {
+              "name": "Fountain",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 65.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 65.5
+              }
+            }
+          ]
+        },
+        {
+          "name": "Invert to Slow",
+          "icon": "Piano/BlueKey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 104,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 104
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Invert",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 76,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 76
+              }
+            },
+            {
+              "name": "Circles",
+              "icon": "Piano/GreenKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 81.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 81.5
+              }
+            },
+            {
+              "name": "Yellow Stream",
+              "icon": "Piano/YellowKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 87.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 87.5
+              }
+            },
+            {
+              "name": "Triple Piano",
+              "icon": "Piano/CyanKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 89.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 89.5
+              }
+            },
+            {
+              "name": "Please",
+              "icon": "Piano/BlueKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 104,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 104
+              }
+            }
+          ]
+        },
+        {
+          "name": "Final Attacks",
+          "icon": "Piano/GreenKey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 190.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 190.7
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Slow",
+              "icon": "Piano/YellowKey.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 168,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 168
+              }
+            },
+            {
+              "name": "Red/Blue",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 177.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 177.5
+              }
+            },
+            {
+              "name": "Curving",
+              "icon": "Piano/GreenKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 183,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 183
+              }
+            },
+            {
+              "name": "Final",
+              "icon": "Piano/CyanKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 7.7,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 7.7
+              }
+            }
+          ]
+        },
+        {
+          "name": "Red Piano",
+          "icon": "Piano/RedPiano.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd",
+              "delay": 5.5
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 48,
+            "delay": 10.5
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Easy",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "ParentStart",
+                  "delay": 10.5
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 11.5,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 11.5
+              }
+            },
+            {
+              "name": "Medium",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10
+              }
+            },
+            {
+              "name": "Hard",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 7,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 7
+              }
+            },
+            {
+              "name": "L I N E",
+              "icon": "Piano/RedKey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 9,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 9
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Emperor Ex",
+      "show": [
+        {
+          "type": "Room",
+          "value": 747
+        },
+        {
+          "type": "GameSave",
+          "room": 707,
+          "left": 250,
+          "right": 550,
+          "bottom": 400
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 747
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "freeze": 4.4,
+      "attacks": [
+        {
+          "name": "Pattern",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "BossStart",
+              "delay": 0.1
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Count to 20",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Lines",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Machine Gun",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Grey Circles",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Fruit Waves",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Exploding Fruit",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange EmperorHP"
+            }
+          ]
+        },
+        {
+          "name": "Final",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dotkid Ex",
+      "show": [
+        {
+          "type": "Room",
+          "value": 746
+        },
+        {
+          "type": "GameSave",
+          "room": 707,
+          "left": 550
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 746
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "freeze": 6.1,
+      "attacks": [
+        {
+          "name": "Sheer Brilliance",
+          "icon": "KidHead.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 154,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 154,
+            "delay": 6.1
+          }
+        },
+        {
+          "name": "Fruit Stream",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 164.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 164.7
+          }
+        },
+        {
+          "name": "Colored Bursts",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 172.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 172.5
+          }
+        },
+        {
+          "name": "Purple Chaos",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 190.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 190.8
+          }
+        },
+        {
+          "name": "Green Rain",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 209,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 209
+          }
+        },
+        {
+          "name": "Blue Bursts",
+          "icon": "FruitAzure.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 225.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 225.5
+          }
+        },
+        {
+          "name": "Easy Leeks",
+          "icon": "Leek.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 245.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 245.5
+          }
+        },
+        {
+          "name": "Impossible Leeks",
+          "icon": "TripleLeek.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 268,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 268
+          }
+        },
+        {
+          "name": "Never Gonna Happen",
+          "icon": "FeelsBadMan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Colonel Ex",
+      "show": [
+        {
+          "type": "Room",
+          "value": 748
+        },
+        {
+          "type": "GameSave",
+          "room": 707,
+          "left": 250,
+          "top": 400,
+          "right": 550
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 748
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Colonel",
+          "icon": "Colonel/Head.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "AttackEnd",
+              "attack": "Platform"
+            }
+          ],
+          "bar": {
+            "seconds": 124,
+            "delay": 2.6
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Intro",
+              "icon": "Colonel/Intro.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 7,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 7,
+                "delay": 2.6
+              }
+            },
+            {
+              "name": "First Attack",
+              "icon": "Colonel/First.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 29,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 29
+              }
+            },
+            {
+              "name": "Dots",
+              "icon": "Colonel/Dots.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 47,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 47
+              }
+            },
+            {
+              "name": "Green Seeds",
+              "icon": "Colonel/Seeds.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 58,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 58
+              }
+            },
+            {
+              "name": "Blue Arrows",
+              "icon": "Colonel/Arrows.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 75.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 75.5
+              }
+            },
+            {
+              "name": "Curving",
+              "icon": "Colonel/Curving.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 95.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 95.5
+              }
+            },
+            {
+              "name": "Final",
+              "icon": "Colonel/Final.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 124,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 124
+              }
+            },
+            {
+              "name": "Platform",
+              "icon": "Colonel/Platform.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange ColonelHP"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Red Colonel",
+          "icon": "Colonel/RedHead.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 150.4,
+            "delay": 22.5
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Red Seeds",
+              "icon": "Colonel/RedSeeds.png",
+              "start": [
+                {
+                  "type": "ParentStart",
+                  "delay": 22.5
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 7.2,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 7.2
+              }
+            },
+            {
+              "name": "Double Bullets",
+              "icon": "Colonel/DoubleBullet.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14
+              }
+            },
+            {
+              "name": "Red/Blue Circles",
+              "icon": "Colonel/RedBlueOrbs.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14.2,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14.2
+              }
+            },
+            {
+              "name": "Broken Spiral",
+              "icon": "Colonel/RedSpiral.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14
+              }
+            },
+            {
+              "name": "The Corridor",
+              "icon": "Colonel/DoubleCorridor.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14.3,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14.3
+              }
+            },
+            {
+              "name": "Red Mayhem",
+              "icon": "Colonel/RedLines.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 21.2,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 21.2
+              }
+            },
+            {
+              "name": "Splitting Bullets",
+              "icon": "Colonel/RedBlueArrows.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14.5,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14.5
+              }
+            },
+            {
+              "name": "Double Chaos",
+              "icon": "Colonel/RedBlueDouble.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14
+              }
+            },
+            {
+              "name": "Final",
+              "icon": "Colonel/RedCross.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14.5,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "YoYo",
+      "show": [
+        {
+          "type": "Room",
+          "value": 722
+        },
+        {
+          "type": "GameSave",
+          "room": 749
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 722
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 11,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 11,
+            "delay": 1.8
+          }
+        },
+        {
+          "name": "Red Circle",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 31,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 31
+          }
+        },
+        {
+          "name": "Blue And Purple",
+          "icon": "FruitAzure.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 40,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 40
+          }
+        },
+        {
+          "name": "Bad Crop",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 48.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 48.5
+          }
+        },
+        {
+          "name": "Cyan Bounces",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 57,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 57
+          }
+        },
+        {
+          "name": "Spirals",
+          "icon": "FruitGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 76,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 76
+          }
+        },
+        {
+          "name": "Platform",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 113,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 113
+          }
+        },
+        {
+          "name": "White Sprays",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 119.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 119.5
+          }
+        },
+        {
+          "name": "Everything",
+          "icon": "KidHead.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 162,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 162
+          }
+        },
+        {
+          "name": "Good Luck",
+          "icon": "Kappa.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "end": 178
+          }
+        }
+      ]
+    },
+    {
+      "name": "Blue",
+      "show": [
+        {
+          "type": "Room",
+          "value": 723
+        },
+        {
+          "type": "GameSave",
+          "room": 750
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 723
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Circles",
+          "icon": "BlueArea/Arrow.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 27,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 27,
+            "delay": 2
+          }
+        },
+        {
+          "name": "Windmill",
+          "icon": "BlueArea/ThreeBalls.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 53,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 53
+          }
+        },
+        {
+          "name": "Ball Spray",
+          "icon": "BlueArea/Balls.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 82,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 82
+          }
+        },
+        {
+          "name": ":) :) :)",
+          "icon": "BlueArea/All.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 106.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 106.5
+          }
+        },
+        {
+          "name": "Air Phase",
+          "icon": "BlueArea/Light.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 120.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 120.4
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "BlueArea/Circle.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "end": 132
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tokoroten",
+      "show": [
+        {
+          "type": "Room",
+          "value": 753
+        },
+        {
+          "type": "GameSave",
+          "room": 751
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 753
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "Tokoroten/FruitNeon.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 11.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 11.5,
+            "delay": 3
+          }
+        },
+        {
+          "name": "Downward Grid",
+          "icon": "Tokoroten/FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 21,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 21
+          }
+        },
+        {
+          "name": "Round We Go",
+          "icon": "Tokoroten/FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 46,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 46
+          }
+        },
+        {
+          "name": "Random Fruit",
+          "icon": "Tokoroten/FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 69.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 69.5
+          }
+        },
+        {
+          "name": "Targeted Bursts",
+          "icon": "Tokoroten/FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 78.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 78.3
+          }
+        },
+        {
+          "name": "Upward Grid",
+          "icon": "Tokoroten/FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 88,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 88
+          }
+        },
+        {
+          "name": "The Star",
+          "icon": "Tokoroten/FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 98.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 98.5
+          }
+        },
+        {
+          "name": "Yin Yang",
+          "icon": "Tokoroten/FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 106.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 106.9
+          }
+        },
+        {
+          "name": "Final Circles",
+          "icon": "Tokoroten/FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "end": 115
+          }
+        }
+      ]
+    }
+  ]
+}

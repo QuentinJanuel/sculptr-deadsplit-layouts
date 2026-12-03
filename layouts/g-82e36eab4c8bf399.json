@@ -1,0 +1,931 @@
+{
+  "title": "I wanna be the Last TIS",
+  "game": {
+    "title": "I Wanna be the Last TIS",
+    "archiveId": 4764
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the Last TIS\"",
+  "bosses": [
+    {
+      "name": "Last TIS",
+      "show": [
+        {
+          "type": "Room",
+          "value": 256
+        },
+        {
+          "type": "GameSave",
+          "room": 257
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 256
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "First Phase",
+          "start": [
+            {
+              "type": "Room",
+              "value": 256
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 260
+            }
+          ],
+          "bar": {
+            "seconds": 136.841
+          },
+          "attacks": [
+            {
+              "name": "Intro",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 9.009,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 9.009
+              }
+            },
+            {
+              "name": "死ぬがよい",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 6.506,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 6.506
+              }
+            },
+            {
+              "name": "Yellow Bubbles",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 7.341,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 7.341
+              }
+            },
+            {
+              "name": "Outgrowing Arrow",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 9.409,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 9.409
+              }
+            },
+            {
+              "name": "Ye Ol' Switcheroo",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 5.572,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 5.572
+              }
+            },
+            {
+              "name": "Divded Longhener",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14.949,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14.949
+              }
+            },
+            {
+              "name": "Butterfly Circle",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 20.654,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 20.654
+              }
+            },
+            {
+              "name": "Triple Colonel",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 14.981,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 14.981
+              }
+            },
+            {
+              "name": "Spike Wall",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 13.18,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 13.18
+              }
+            },
+            {
+              "name": "Yellow Circles",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 16.784,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 16.784
+              }
+            },
+            {
+              "name": "Red Circle Burst",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 18.456,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 18.456
+              }
+            }
+          ]
+        },
+        {
+          "name": "Second Phase",
+          "start": [
+            {
+              "type": "Room",
+              "value": 260
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 264
+            }
+          ],
+          "bar": {
+            "seconds": 107.376
+          },
+          "attacks": [
+            {
+              "name": "2nd Body Intro",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 15.54,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 15.54
+              }
+            },
+            {
+              "name": "Red Waterfall",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.744,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10.744
+              }
+            },
+            {
+              "name": "Red Upstream",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.711,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10.711
+              }
+            },
+            {
+              "name": "Blue Slight Curve",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.71,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10.71
+              }
+            },
+            {
+              "name": "Spinning Red",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 5.239,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 5.239
+              }
+            },
+            {
+              "name": "Reversed Blue",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 5.005,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 5.005
+              }
+            },
+            {
+              "name": "Best of both worlds",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.21,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10.21
+              }
+            },
+            {
+              "name": "Red and Blue Outburst",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8.609,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8.609
+              }
+            },
+            {
+              "name": "Blue Walls",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 11.344,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 11.344
+              }
+            },
+            {
+              "name": "Additional Daggers",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.144,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10.144
+              }
+            },
+            {
+              "name": "Spinning Rainbow",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 9.12,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 9.12
+              }
+            }
+          ]
+        },
+        {
+          "name": "Third Phase",
+          "start": [
+            {
+              "type": "Room",
+              "value": 264
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 265
+            }
+          ],
+          "bar": {
+            "seconds": 114.914
+          },
+          "attacks": [
+            {
+              "name": "Red Overload",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 20.44,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 20.44
+              }
+            },
+            {
+              "name": "∞ catJAM",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.21,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10.21
+              }
+            },
+            {
+              "name": "catJAM Spiral",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 11.479,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 11.479
+              }
+            },
+            {
+              "name": "Reversed catJAM Spiral",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.243,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10.243
+              }
+            },
+            {
+              "name": "Red Bouncing Jammer",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 10.311,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 10.311
+              }
+            },
+            {
+              "name": "Blue Bouncing Jammer",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 9.809,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 9.809
+              }
+            },
+            {
+              "name": "Red Orbs and Dagger",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 21.722,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 21.722
+              }
+            },
+            {
+              "name": "Red Spinning Arrow",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 20.7,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 20.7
+              }
+            }
+          ]
+        },
+        {
+          "name": "Fourth Phase",
+          "start": [
+            {
+              "type": "Room",
+              "value": 266
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 269
+            }
+          ],
+          "bar": {
+            "seconds": 81.73
+          },
+          "attacks": [
+            {
+              "name": "50/50",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 9.96,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 9.96
+              }
+            },
+            {
+              "name": "Rainbow Circles",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 3.303,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 3.303
+              }
+            },
+            {
+              "name": "Red and Blue Outburst Circle",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 8.542,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 8.542
+              }
+            },
+            {
+              "name": "Red Colonel Moment",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 6.84,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 6.84
+              }
+            },
+            {
+              "name": "Red Madness",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 5.906,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 5.906
+              }
+            },
+            {
+              "name": "Blue Madness",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 3.904,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 3.904
+              }
+            },
+            {
+              "name": "Rainbow Red",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 3.97,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 3.97
+              }
+            },
+            {
+              "name": "Rainbow Blue",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 3.904,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 3.904
+              }
+            },
+            {
+              "name": "Rainbow Both",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 3.971,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 3.971
+              }
+            },
+            {
+              "name": "Halting Red",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 2.903,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 2.903
+              }
+            },
+            {
+              "name": "Green Circle",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 1.968,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 1.968
+              }
+            },
+            {
+              "name": "Red Veil",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 15.75,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 15.75
+              }
+            },
+            {
+              "name": "Red Seeds",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 9.809,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 9.809
+              }
+            }
+          ]
+        },
+        {
+          "name": "Last Phase",
+          "icon": "PogChamp.png",
+          "start": [
+            {
+              "type": "Room",
+              "value": 269
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 270
+            }
+          ],
+          "bar": {
+            "seconds": 177.043
+          },
+          "attacks": [
+            {
+              "name": "Longhener Phanteon",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 177.043,
+                  "from": "self"
+                }
+              ],
+              "bar": {
+                "seconds": 177.043
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "title": "I wanna Odoryanse",
+  "game": {
+    "title": "I wanna Odoryanse",
+    "archiveId": 12473
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna Odoryanse (Shinobu)\"",
+  "bosses": [
+    {
+      "name": "Odoryanse",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 151
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 151
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Beginning",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 91.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 91.8
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Intro",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 11.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 11.1
+              }
+            },
+            {
+              "name": "Blue Space",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 22.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 22.1
+              }
+            },
+            {
+              "name": "Verse 1",
+              "icon": "FruitLightGrey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 36.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 36.1
+              }
+            },
+            {
+              "name": "Briefing 1",
+              "icon": "FruitOrange.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 47.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 47.4
+              }
+            },
+            {
+              "name": "Easy Patterns",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 69,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 69
+              }
+            },
+            {
+              "name": "Shapes 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 75.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 75.1
+              }
+            },
+            {
+              "name": "Shapes 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 80.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 80.9
+              }
+            },
+            {
+              "name": "Shapes 3",
+              "icon": "FruitFive.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 91.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 91.8
+              }
+            }
+          ]
+        },
+        {
+          "name": "Middle",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 184.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 184.1
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Interlude",
+              "icon": "FruitYellow.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 103.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 103.1
+              }
+            },
+            {
+              "name": "Black Space",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 114.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 114.1
+              }
+            },
+            {
+              "name": "Verse 2",
+              "icon": "FruitGreen.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 125.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 125.5
+              }
+            },
+            {
+              "name": "Briefing 2",
+              "icon": "FruitOrange.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 136,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 136
+              }
+            },
+            {
+              "name": "Closeup",
+              "icon": "FruitWhite.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 148,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 148
+              }
+            },
+            {
+              "name": "Rainbow",
+              "icon": "FruitLightGrey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 159,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 159
+              }
+            },
+            {
+              "name": "Spurting Out",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 164.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 164.4
+              }
+            },
+            {
+              "name": "Random",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 170.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 170.2
+              }
+            },
+            {
+              "name": "Rainbow 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 184.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 184.1
+              }
+            }
+          ]
+        },
+        {
+          "name": "End",
+          "icon": "PogChamp.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 198.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 198.1
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Outro",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 190,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 190
+              }
+            },
+            {
+              "name": "Don't Choke",
+              "icon": "Kappa.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 198.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 198.1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

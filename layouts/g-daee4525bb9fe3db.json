@@ -1,0 +1,217 @@
+{
+  "title": "Love in love of love for love",
+  "game": {
+    "title": "Love in love of love for love",
+    "archiveId": 15359
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"Love in love of love for love\"",
+  "bosses": [
+    {
+      "name": "Love",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 14
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 16,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 16
+          }
+        },
+        {
+          "name": "Curving",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 30.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 30.5
+          }
+        },
+        {
+          "name": "Shapes",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 44.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 44.5
+          }
+        },
+        {
+          "name": "Crazy Shapes",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58
+          }
+        },
+        {
+          "name": "Rings",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 72,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 72
+          }
+        },
+        {
+          "name": "Two Apples",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 90,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 90
+          }
+        },
+        {
+          "name": "Colored Rings",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 112.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 112.6
+          }
+        },
+        {
+          "name": "Mayhem",
+          "icon": "NotLikeThis.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 130,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 130
+          }
+        },
+        {
+          "name": "Corner Apples",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 148,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 148
+          }
+        },
+        {
+          "name": "Shakes",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 162.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 162.5
+          }
+        }
+      ]
+    }
+  ]
+}

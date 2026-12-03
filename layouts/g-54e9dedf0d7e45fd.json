@@ -1,0 +1,488 @@
+{
+  "title": "I wanna be the semantic compositions on death and its meaning",
+  "game": {
+    "title": "I wanna be the semantic compositions on death and its meaning",
+    "archiveId": 6425
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the semantic compositions on death and its meaning\"",
+  "bosses": [
+    {
+      "name": "Semantic Left (Flood)",
+      "show": [
+        {
+          "type": "Room",
+          "value": 157
+        },
+        {
+          "type": "GameSave",
+          "room": 160,
+          "left": 800,
+          "top": 32,
+          "right": 1216,
+          "bottom": 480
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 157
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Bursting & Faster",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 21.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 21.2
+          }
+        },
+        {
+          "name": "Bending & Slower",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 41,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 41
+          }
+        },
+        {
+          "name": "Dagger Arrows",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 61,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 61
+          }
+        },
+        {
+          "name": "Colorful Bending",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 90,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 90
+          }
+        },
+        {
+          "name": "Begin Again",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 100.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 100.5
+          }
+        },
+        {
+          "name": "Fast & Slow",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 100.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 100.5
+          }
+        },
+        {
+          "name": "Slow & Fast",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 120.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 120.2
+          }
+        },
+        {
+          "name": "Clustering",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 140,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 140
+          }
+        },
+        {
+          "name": "Triangles",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 160,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 160
+          }
+        },
+        {
+          "name": "Showering",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 199.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 199.3
+          }
+        },
+        {
+          "name": "Unhappy Platforms",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 280,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 280
+          }
+        }
+      ]
+    },
+    {
+      "name": "Semantic Right (Tree)",
+      "show": [
+        {
+          "type": "Room",
+          "value": 159
+        },
+        {
+          "type": "GameSave",
+          "room": 160,
+          "left": 1216,
+          "top": 32,
+          "right": 1568,
+          "bottom": 480
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 159
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Beginning",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 8
+          }
+        },
+        {
+          "name": "Bending Sprays",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 25.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 25.8
+          }
+        },
+        {
+          "name": "Fast & Slow",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 42.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 42.8
+          }
+        },
+        {
+          "name": "Speed Madness",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 60.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 60.1
+          }
+        },
+        {
+          "name": "Double Bullets",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 77.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 77.7
+          }
+        },
+        {
+          "name": "Beating Circles",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 94.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 94.8
+          }
+        },
+        {
+          "name": "Targeted Random",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 112.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 112.1
+          }
+        },
+        {
+          "name": "Top Corners",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 129.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 129.8
+          }
+        },
+        {
+          "name": "Bending Corners",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 146.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 146.8
+          }
+        },
+        {
+          "name": "Slow Motion",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 164,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 164
+          }
+        },
+        {
+          "name": "Infinite Blast",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 198.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 198.7
+          }
+        },
+        {
+          "name": "Death Burst",
+          "icon": "Kappa.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 203.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 203.8
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "title": "I Wanna KiraKira",
+  "game": {
+    "title": "I Wanna Kirakira",
+    "archiveId": 11763
+  },
+  "authors": [
+    "Redire"
+  ],
+  "license": "MIT",
+  "source": "DeadSplit v1.0 (Fangame Archive 534)",
+  "bosses": [
+    {
+      "name": "KiraKira",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 3
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 4
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "First Attack",
+          "icon": "KiraKira/First Attack.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 11,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 11,
+            "delay": 0.5
+          }
+        },
+        {
+          "name": "Bullets Rain",
+          "icon": "Cyber/RedBlueSeeds.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 20.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 20.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Left Right Left Right",
+          "icon": "KiraKira/Left Right.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Second Wave",
+          "icon": "KiraKira/Second Wave.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 49,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 49,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Moving Walls",
+          "icon": "KiraKira/Moving Walls.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58.3,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Cross Bullets",
+          "icon": "KiraKira/Cross Bullets.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 68.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 68.2,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Bouncing Apples",
+          "icon": "KiraKira/Bouncing Apples.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 78.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 78.3,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Four Lamps",
+          "icon": "KiraKira/Four Lamps.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 88.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 88.5,
+            "delay": 1
+          }
+        },
+        {
+          "name": "Platform",
+          "icon": "KiraKira/Platform.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 108.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 108.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "KiraKira/Final.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 117.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 117.8,
+            "delay": 1
+          }
+        }
+      ]
+    }
+  ]
+}

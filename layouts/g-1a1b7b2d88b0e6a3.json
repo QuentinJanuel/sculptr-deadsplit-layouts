@@ -1,0 +1,215 @@
+{
+  "title": "I Wanna Fly Far Bounce",
+  "game": {
+    "title": "I wanna fly Far Bounce",
+    "archiveId": 10247
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna Fly Far Bounce\"",
+  "bosses": [
+    {
+      "name": "Fly Far Bounce",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 15
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 16
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "value": 1
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 12.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 12.7
+          }
+        },
+        {
+          "name": "Central Spinner",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 18.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 18.6
+          }
+        },
+        {
+          "name": "Corners",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 24.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 24.5
+          }
+        },
+        {
+          "name": "The Spiral",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 36.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 36.3
+          }
+        },
+        {
+          "name": "Rain",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 48,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 48
+          }
+        },
+        {
+          "name": "Enclosure",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 59.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 59.9
+          }
+        },
+        {
+          "name": "Corners+",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 71.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 71.3
+          }
+        },
+        {
+          "name": "Explosions",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 81.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 81.6
+          }
+        },
+        {
+          "name": "Central Spinner 2",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 87.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 87.5
+          }
+        },
+        {
+          "name": "Final",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 94,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 94
+          }
+        }
+      ]
+    }
+  ]
+}

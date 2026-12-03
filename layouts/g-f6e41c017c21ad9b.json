@@ -1,0 +1,866 @@
+{
+  "title": "I wanna be the MHC",
+  "game": {
+    "title": "I wanna be the MHC",
+    "archiveId": 5157
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the MHC\"",
+  "bosses": [
+    {
+      "name": "MHC",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 149
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 150
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 27.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 27.8,
+            "delay": 5.2
+          },
+          "attacks": [
+            {
+              "name": "Circles",
+              "icon": "FruitOrange.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 16.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 16.5,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Curving Circles",
+              "icon": "FruitViolet.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 27.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 27.8,
+                "delay": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Basic Patterns",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39.8,
+            "delay": 0
+          },
+          "attacks": [
+            {
+              "name": "Quadrature",
+              "icon": "FruitFive.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 30.6,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 30.6,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Aiming Lines",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 33.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 33.5,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Central Spiral",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 36.6,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 36.6,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Inward Lines",
+              "icon": "FruitYellow.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 39.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 39.8,
+                "delay": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Interlude",
+          "icon": "FruitAzure.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 73,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 73,
+            "delay": 0
+          },
+          "attacks": [
+            {
+              "name": "Loop Around",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 51.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 51.1,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Rising",
+              "icon": "FruitAzure.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 61.7,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 61.7,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Stay in the corner",
+              "icon": "FruitOrange.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 73,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 73,
+                "delay": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Lovetrap",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 84.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 84.3,
+            "delay": 0
+          },
+          "attacks": [
+            {
+              "name": "Vertical",
+              "icon": "FruitAzure.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 78.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 78.8,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Horizontal",
+              "icon": "FruitGreen.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 84.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 84.3,
+                "delay": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Between the Legs",
+          "icon": "Miku.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 106.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 106.9,
+            "delay": 0
+          },
+          "attacks": [
+            {
+              "name": "Curving Pattern",
+              "icon": "FruitCyan.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 87.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 87.5,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Spiral Burst",
+              "icon": "FruitFive.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 90.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 90.3,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Aimed RNG",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 93.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 93.1,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Actual RNG",
+              "icon": "FruitViolet.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 95.6,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 95.6,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Bouncing Pattern",
+              "icon": "FruitGreen.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 101.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 101.2,
+                "delay": 0
+              }
+            },
+            {
+              "name": "The Jump",
+              "icon": "FruitGrey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 106.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 106.9,
+                "delay": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Rainbow",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 129.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 129.4,
+            "delay": 0
+          }
+        },
+        {
+          "name": "MHC Patterns",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 149.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 149.2,
+            "delay": 0
+          },
+          "attacks": [
+            {
+              "name": "Aimed Diamond",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 132.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 132.3,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Get to the Middle",
+              "icon": "FruitOrange.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 135.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 135.1,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Aimed Vs",
+              "icon": "FruitYellow.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 137.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 137.9,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Explosions",
+              "icon": "FruitGreen.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 140.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 140.8,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Circles to Stars",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 143.6,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 143.6,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Apple Align",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 146.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 146.4,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Closing Box\r\n",
+              "icon": "FruitPink.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 149.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 149.2,
+                "delay": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Colors",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 174.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 174.6,
+            "delay": 0
+          },
+          "attacks": [
+            {
+              "name": "Colored RNG",
+              "icon": "FruitFive.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 163.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 163.3,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Colored Patterns",
+              "icon": "FruitWhite.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 174.6,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 174.6,
+                "delay": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "RNG Hell",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 106.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 106.9,
+            "delay": 0
+          },
+          "attacks": [
+            {
+              "name": "Begin/Denparadigm",
+              "icon": "FruitWhite.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 185.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 185.9,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Down Right Up",
+              "icon": "FruitLightGrey.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 191.6,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 191.6,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Rubik's Cube",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 196.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 196.2,
+                "delay": 0
+              }
+            },
+            {
+              "name": "COSMO",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 207.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 207.8,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Blue/Orange Hell",
+              "icon": "FruitOrange.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 213.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 213.5,
+                "delay": 0
+              }
+            },
+            {
+              "name": "Final",
+              "icon": "FruitFive.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 219.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 219.9,
+                "delay": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

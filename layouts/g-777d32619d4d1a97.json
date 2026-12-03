@@ -1,0 +1,315 @@
+{
+  "title": "I wanna be the TIS",
+  "game": {
+    "title": "I Wanna be the TIS",
+    "archiveId": 7027
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the TIS\"",
+  "bosses": [
+    {
+      "name": "Body 1",
+      "show": [
+        {
+          "type": "Room",
+          "value": 256
+        }
+      ],
+      "start": [
+        {
+          "type": "Unsupported",
+          "what": "Both"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Phase 1",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Intro",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 7.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 7.3
+              }
+            },
+            {
+              "name": "Wavy Barrage",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 39.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 39.1
+              }
+            },
+            {
+              "name": "Wave Pattern",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 50,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 50
+              }
+            },
+            {
+              "name": "Line RNG",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 63.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 63.4
+              }
+            },
+            {
+              "name": "Middle Spray",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 68,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 68
+              }
+            },
+            {
+              "name": "Green Orb",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 84.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 84.4
+              }
+            },
+            {
+              "name": "The Wall Is Here",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 109,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 109
+              }
+            },
+            {
+              "name": "Free Attack",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 115.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 115.4
+              }
+            },
+            {
+              "name": "Platform",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1HP",
+                  "delay": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Phase 2",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Intro",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ]
+            },
+            {
+              "name": "Curving",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ]
+            },
+            {
+              "name": "Fast",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ]
+            },
+            {
+              "name": "Slowdown",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ]
+            },
+            {
+              "name": "Stutter",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ]
+            },
+            {
+              "name": "Rain",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ]
+            },
+            {
+              "name": "Final",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "GameSave"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

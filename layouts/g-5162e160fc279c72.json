@@ -1,0 +1,274 @@
+{
+  "title": "I wanna be the Noesis",
+  "game": {
+    "title": "I wanna be the Noesis",
+    "archiveId": 5518
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the Noesis\"",
+  "bosses": [
+    {
+      "name": "Final Boss",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 143
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 163
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "freeze": 7,
+      "attacks": [
+        {
+          "name": "Shirley",
+          "start": [
+            {
+              "type": "BossStart",
+              "delay": 7
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange Body1_hp",
+              "delay": 7.2
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Wave",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            },
+            {
+              "name": "Explosions",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            },
+            {
+              "name": "Catastrophe",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Yune",
+          "start": [
+            {
+              "type": "PrevAttackEnd",
+              "delay": 0.2
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange Body1_hp",
+              "delay": 7.2
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Lines",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            },
+            {
+              "name": "Aimed",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            },
+            {
+              "name": "Spiral",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Airi",
+          "start": [
+            {
+              "type": "PrevAttackEnd",
+              "delay": 0.2
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange Body1_hp",
+              "delay": 7.2
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Curving",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            },
+            {
+              "name": "Disaster",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            },
+            {
+              "name": "Rainbow",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Masaki",
+          "start": [
+            {
+              "type": "PrevAttackEnd",
+              "delay": 0.2
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange Body1_hp"
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Gravity",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            },
+            {
+              "name": "Sprays",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            },
+            {
+              "name": "domu_game",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "Unsupported",
+                  "what": "AddressChange Body1_hp"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

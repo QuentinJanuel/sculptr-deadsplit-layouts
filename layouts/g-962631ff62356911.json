@@ -1,0 +1,182 @@
+{
+  "title": "I wanna bye the Entrance",
+  "game": {
+    "title": "I wanna bye the Entrance",
+    "archiveId": 8667
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna bye the Entrance\"",
+  "bosses": [
+    {
+      "name": "Entrance",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 139
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 139
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 23.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 23.2,
+            "delay": 1.5
+          }
+        },
+        {
+          "name": "Fruit Flow",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 28.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 28.1
+          }
+        },
+        {
+          "name": "Speed Change",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 42.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 42.9
+          }
+        },
+        {
+          "name": "Bouncing Fruit",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 52.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 52.3
+          }
+        },
+        {
+          "name": "White Bounces",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 63,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 63
+          }
+        },
+        {
+          "name": "Fruit Trails",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 85.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 85.8
+          }
+        },
+        {
+          "name": "Horizontal Bursts",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 102,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 102
+          }
+        },
+        {
+          "name": "Final",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 108,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 107.5
+          }
+        }
+      ]
+    }
+  ]
+}

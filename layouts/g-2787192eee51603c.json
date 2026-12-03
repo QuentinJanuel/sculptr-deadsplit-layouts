@@ -1,0 +1,383 @@
+{
+  "title": "I Wanna be the Hidden++",
+  "game": {
+    "title": "I wanna be the Hidden++",
+    "archiveId": 4267
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna be the Hidden++\"",
+  "bosses": [
+    {
+      "name": "Hidden++",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 176
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 176
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Regular Miku",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 131.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 131.7
+          },
+          "attacks": [
+            {
+              "name": "Intro Bouncing",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 15.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 15.4
+              }
+            },
+            {
+              "name": "Blue Jitter & Patterns",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 32.45,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 32.45
+              }
+            },
+            {
+              "name": "Aimed Line & RNG",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 38.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 38.8
+              }
+            },
+            {
+              "name": "Aimed Circles",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 50,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 50
+              }
+            },
+            {
+              "name": "Corner Bursts",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 59.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 59.5
+              }
+            },
+            {
+              "name": "Chorus 1",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 84.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 84.5
+              }
+            },
+            {
+              "name": "Lone Aimed Cherry",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 106,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 106
+              }
+            },
+            {
+              "name": "Chaos",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 117.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 117.5
+              }
+            },
+            {
+              "name": "Fake Final",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 131.7,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 131.7
+              }
+            }
+          ]
+        },
+        {
+          "name": "Angry Miku",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 242,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 242
+          },
+          "attacks": [
+            {
+              "name": "Aimed Line & RNG 2",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 138.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 138.8
+              }
+            },
+            {
+              "name": "Aimed Circles 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 150,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 150
+              }
+            },
+            {
+              "name": "Corner Bursts 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 159.6,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 159.6
+              }
+            },
+            {
+              "name": "Chorus 2",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 183.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 183.2
+              }
+            },
+            {
+              "name": "Final Chorus",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 194.75,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 194.75
+              }
+            },
+            {
+              "name": "Final Aimed Line & RNG",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 205.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 205.8
+              }
+            },
+            {
+              "name": "Final Blue Jitter",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 220.1,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 220.1
+              }
+            },
+            {
+              "name": "Pati Chokes",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 242,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 242
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

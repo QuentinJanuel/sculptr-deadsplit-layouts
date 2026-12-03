@@ -1,0 +1,191 @@
+{
+  "title": "Milky Ways v1.1",
+  "game": {
+    "title": "Milky Ways",
+    "archiveId": 15456
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"Milky Ways\"",
+  "bosses": [
+    {
+      "name": "Milky Way",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 0
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 18,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 18
+          }
+        },
+        {
+          "name": "1st Bonanza",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39
+          }
+        },
+        {
+          "name": "Circles",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 59.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 59.9
+          }
+        },
+        {
+          "name": "Windmill",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 82.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 82.5
+          }
+        },
+        {
+          "name": "2nd Bonanza",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 114,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 114
+          }
+        },
+        {
+          "name": "Box",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 135.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 135.3
+          }
+        },
+        {
+          "name": "Lasers",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 150.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 150.5
+          }
+        },
+        {
+          "name": "Treadmill",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 160.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 160.5
+          }
+        },
+        {
+          "name": "3rd Bonanza",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 182.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 182.5
+          }
+        }
+      ]
+    }
+  ]
+}

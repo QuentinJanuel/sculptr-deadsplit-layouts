@@ -1,0 +1,293 @@
+{
+  "title": "i wanna be the contrary",
+  "game": {
+    "title": "I wanna be the Contrary",
+    "archiveId": 2875
+  },
+  "authors": [
+    "Redire"
+  ],
+  "license": "MIT",
+  "source": "DeadSplit v1.0 (Fangame Archive 534)",
+  "bosses": [
+    {
+      "name": "BENZEN",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 141
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 114
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "Contrary/Intro.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 23.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 23.3,
+            "delay": 2
+          }
+        },
+        {
+          "name": "Pattern",
+          "icon": "Contrary/Pattern.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 41,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 41,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Crazy Yellow Apple",
+          "icon": "Contrary/Crazy Yellow Apple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 47,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 47,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Lines",
+          "icon": "Contrary/Lines.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 61,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 61,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Kill the Apple",
+          "icon": "Contrary/Kill the apple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 69.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 69.5,
+            "delay": 0.5
+          }
+        },
+        {
+          "name": "Flower",
+          "icon": "Contrary/Flower.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 76.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 76.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Curving",
+          "icon": "Contrary/curving.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 94.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 94.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Blue RNG",
+          "icon": "Contrary/Blue RNG.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 108.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 108.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Black Intro",
+          "icon": "Contrary/Black Intro.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 116.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 116.5,
+            "delay": 1
+          }
+        },
+        {
+          "name": "Mad Apples",
+          "icon": "Contrary/Mad Apples.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 131.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 131.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "C2H4Cl2",
+          "icon": "Contrary/C2H4Cl2.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 145,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 145,
+            "delay": 0
+          }
+        },
+        {
+          "name": "K3 HYPE",
+          "icon": "Contrary/K3 HYPE.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 175.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 175.5,
+            "delay": 1
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "Contrary/Final.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 198,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 198,
+            "delay": 0
+          }
+        }
+      ]
+    }
+  ]
+}

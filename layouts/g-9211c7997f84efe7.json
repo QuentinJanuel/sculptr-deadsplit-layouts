@@ -1,0 +1,265 @@
+{
+  "title": "Invincible Alien",
+  "game": {
+    "title": "Invincible Alien",
+    "archiveId": 15076
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"Invincible Alien\"",
+  "bosses": [
+    {
+      "name": "Invincible Alien",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 150
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 150
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 18.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 18.5
+          }
+        },
+        {
+          "name": "Early Patterns",
+          "icon": "Flandre/BlackCherry.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 47,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 47
+          }
+        },
+        {
+          "name": "Darkness 1",
+          "icon": "FruitLightGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 56.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 56.7
+          }
+        },
+        {
+          "name": "Chorus",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 81.85,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 81.85
+          }
+        },
+        {
+          "name": "White Line",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 94.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 94.5
+          }
+        },
+        {
+          "name": "Central Dance",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 116.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 116.5
+          }
+        },
+        {
+          "name": "Darkness 2",
+          "icon": "FruitGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 138.85,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 138.85
+          }
+        },
+        {
+          "name": "That Jump",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 143,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 143
+          }
+        },
+        {
+          "name": "Meteors",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 148,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 148
+          }
+        },
+        {
+          "name": "Curving Teleport",
+          "icon": "FruitAzure.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 151.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 151.5
+          }
+        },
+        {
+          "name": "Timing Drop",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 164,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 164
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 177,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 177
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "title": "I Wanna Kill The Lovegood",
+  "game": {
+    "title": "I wanna kill the Lovegood",
+    "archiveId": 11556
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna Kill The Lovegood\"",
+  "bosses": [
+    {
+      "name": "The Best Salt",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 205
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 204
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "~Deaths Before DS",
+          "icon": "ThinkingFace.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 0,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 0
+          }
+        },
+        {
+          "name": "Fruit Rain",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 19.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 19.5
+          }
+        },
+        {
+          "name": "RNG Barrier",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 41,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 41
+          }
+        },
+        {
+          "name": "Random(360) I",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 69.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 69.5
+          }
+        },
+        {
+          "name": "Rainbow Bursts",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 79,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 79
+          }
+        },
+        {
+          "name": "Death Spiral",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 98,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 98
+          }
+        },
+        {
+          "name": "Less Random Bursts",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 117.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 117.5
+          }
+        },
+        {
+          "name": "More Random Bursts",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 136.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 136.6
+          }
+        },
+        {
+          "name": "Fountain",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 156,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 156
+          }
+        },
+        {
+          "name": "Bounce Aim",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 175,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 175
+          }
+        },
+        {
+          "name": "Vertical(360)",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 194,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 194
+          }
+        },
+        {
+          "name": "Insanity",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 213.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 213.5
+          }
+        },
+        {
+          "name": "Insanity++",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 234,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 234
+          }
+        },
+        {
+          "name": "Calm Before The Storm",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 246,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 246
+          }
+        },
+        {
+          "name": "KTL Original Bounces",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 258,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 258
+          }
+        },
+        {
+          "name": "Burst Bounce Combination",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 277.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 277.5
+          }
+        },
+        {
+          "name": "Random(360) II",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 299,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 299,
+            "delay": 2
+          }
+        },
+        {
+          "name": "Life Spiral",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 318,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 318
+          }
+        },
+        {
+          "name": "Final OMFG",
+          "icon": "NotLikeThis.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 337.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 337.5
+          }
+        },
+        {
+          "name": "Dead Or Alive?",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 344,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 344
+          }
+        }
+      ]
+    }
+  ]
+}

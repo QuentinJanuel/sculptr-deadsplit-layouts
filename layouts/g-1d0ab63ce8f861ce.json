@@ -1,0 +1,250 @@
+{
+  "title": "I Wanna be the COSMO",
+  "game": {
+    "title": "I wanna be the C/O/S/M/O",
+    "archiveId": 2652
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"Cosmo\"",
+  "bosses": [
+    {
+      "name": "C/O/S/M/O",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 149
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 168
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "COSMO/Intro.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 20,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 20,
+            "delay": 2.5
+          }
+        },
+        {
+          "name": "Yellow Stars",
+          "icon": "COSMO/YellowStars.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 40,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 40,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Squares and Circles",
+          "icon": "COSMO/Squares and circles.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58.2,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Fruit Streams",
+          "icon": "COSMO/Fruit streams.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 74,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 74,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Spiral",
+          "icon": "COSMO/spiral.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 88,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 88,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Rainbow Circles",
+          "icon": "COSMO/Rainbow circles.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 101,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 101,
+            "delay": 1
+          }
+        },
+        {
+          "name": "Grey Fruits",
+          "icon": "COSMO/Grey Fruits.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 118.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 118.5,
+            "delay": 3
+          }
+        },
+        {
+          "name": "Orange Square",
+          "icon": "COSMO/Orange squares.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 128.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 128.8,
+            "delay": 1.5
+          }
+        },
+        {
+          "name": "White & Purple",
+          "icon": "COSMO/White and Purple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 143.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 143.3,
+            "delay": 1.2
+          }
+        },
+        {
+          "name": "Rainbow Star",
+          "icon": "COSMO/Rainbow Star.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 157,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 157,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Final Rainbow",
+          "icon": "COSMO/Final Rainbow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 184,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 184,
+            "delay": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "title": "I wanna Psyched Fevereiro",
+  "game": {
+    "title": "I wanna Psyched Fevereiro",
+    "archiveId": 12922
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna Psyched Fevereiro\"",
+  "bosses": [
+    {
+      "name": "Psyched Fevereiro",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 6
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 6
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 12.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 12.8
+          }
+        },
+        {
+          "name": "Wavy",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Slow One",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 18,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 18
+              }
+            },
+            {
+              "name": "Don't Give Up",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 24.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 24.3
+              }
+            },
+            {
+              "name": "Slower Now",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 30.6,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 30.6
+              }
+            },
+            {
+              "name": "Double Up",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 38.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 38.2
+              }
+            }
+          ]
+        },
+        {
+          "name": "Platform",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "attacks": [
+            {
+              "name": "RNG Circle",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 45.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 45.2
+              }
+            },
+            {
+              "name": "It comes from below",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 51.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 51.4
+              }
+            },
+            {
+              "name": "Sax Time",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 63.4,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 63.4
+              }
+            }
+          ]
+        },
+        {
+          "name": "Build Up",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 77,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 77
+          }
+        },
+        {
+          "name": "Drop",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "attacks": [
+            {
+              "name": "AAAAAAAAA",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 83,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 83
+              }
+            },
+            {
+              "name": "Time Skip",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 88.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 88.5
+              }
+            },
+            {
+              "name": "Big Blue",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 89,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 89
+              }
+            },
+            {
+              "name": "Straighten Up",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 95.8,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 95.8
+              }
+            },
+            {
+              "name": "And Another One",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 102.7,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 102.7
+              }
+            }
+          ]
+        },
+        {
+          "name": "Infinite Jump",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "attacks": [
+            {
+              "name": "Righty Weavy",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 105.3,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 105.3
+              }
+            },
+            {
+              "name": "Lefty Turny",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 108.7,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 108.7
+              }
+            },
+            {
+              "name": "Downy Fally",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 115.06,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 115.06
+              }
+            },
+            {
+              "name": "Messy Party",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 125.2,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 125.2
+              }
+            },
+            {
+              "name": "Final",
+              "icon": "PogChamp.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 129.9,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 129.9
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

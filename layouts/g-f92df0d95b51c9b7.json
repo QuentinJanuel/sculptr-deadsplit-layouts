@@ -1,0 +1,350 @@
+{
+  "title": "I wanna be the Rubik's Cube",
+  "game": {
+    "title": "I wanna be the Rubik's Cube",
+    "archiveId": 6282
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the Rubik's Cube\"",
+  "bosses": [
+    {
+      "name": "Rubik",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 149
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 160
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro?",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 13,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 13,
+            "delay": 6.8
+          }
+        },
+        {
+          "name": "Intro.",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 34,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 34,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Walls and Rain",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 45.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 45.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Hearts and Patterns and Shit",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 56.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 56.8,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Flower",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 67,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 67,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Squares",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 79,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 79,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Squares and Heart",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 91,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 91,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Intro!",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 111.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 111.8,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Haha Squares",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 124,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 124,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Big Platform Rain",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 136,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 136,
+            "delay": 1.8
+          }
+        },
+        {
+          "name": "Big platform Squares \\o/",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 142.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 142.5,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Big Platform Hearts",
+          "icon": "FruitLightGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 147.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 147.7,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Small Platform Curve",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 152.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 152.7,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Small Platform Squares LuL",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 159,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 159,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Small Platform Curve again..",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 169,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 169,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Grand Final",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 195,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 195,
+            "delay": 0
+          }
+        }
+      ]
+    }
+  ]
+}

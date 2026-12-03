@@ -1,0 +1,22 @@
+{
+  "name": "sculptr-deadsplit-layouts",
+  "private": true,
+  "description": "Community DeadSplit layouts for the sculptr DeadSplit mod, served as a static site.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "node tools/check.ts",
+    "test": "node --test tools/*.test.ts",
+    "build": "node tools/build.ts",
+    "add": "node tools/add.ts",
+    "key": "node tools/key.ts",
+    "deploy": "test -n \"$CLOUDFLARE_API_TOKEN\" || { echo 'Set CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID'; exit 1; }; node tools/build.ts && { npx --yes wrangler@4.170.0 pages project create sculptr-deadsplit-layouts --production-branch main || true; } && npx --yes wrangler@4.170.0 pages deploy --branch main"
+  },
+  "devDependencies": {
+    "@sculptr/gm-unpack": "0.1.3",
+    "@sculptr/sculptr": "0.1.6"
+  }
+}

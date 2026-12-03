@@ -1,0 +1,273 @@
+{
+  "title": "I Wanna Buy the Crayon",
+  "game": {
+    "title": "I wanna buy the Crayon",
+    "archiveId": 8649
+  },
+  "authors": [
+    "Redire"
+  ],
+  "license": "MIT",
+  "source": "DeadSplit v1.0 (Fangame Archive 534)",
+  "bosses": [
+    {
+      "name": "Red Crayon",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 177
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 178
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 9.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 9.1,
+            "delay": 0.7
+          }
+        },
+        {
+          "name": "Vertical Big Apples",
+          "icon": "Crayon/VerticalApples.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 29.18,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 29.18,
+            "delay": 2.5
+          }
+        },
+        {
+          "name": "Lines",
+          "icon": "Crayon/Lines.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 63.08,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 63.08,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Let Me Out!",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 83,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 83,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Patterns",
+          "icon": "Crayon/Patterns.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 109.15,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 109.15,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Cross Apples",
+          "icon": "Crayon/CrossApples.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 128.13,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 128.13,
+            "delay": 1
+          }
+        },
+        {
+          "name": "Guitar Solo",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 154,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 154,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Targeting Apples",
+          "icon": "Crayon/TargetingApples.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 165,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 165,
+            "delay": 1
+          }
+        },
+        {
+          "name": "Vertical Big Apples 2",
+          "icon": "Crayon/VerticalApples.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 173,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 173,
+            "delay": 0
+          }
+        },
+        {
+          "name": "Let Me Out! 2",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 193,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 193,
+            "delay": 1
+          }
+        },
+        {
+          "name": "Horizontal Big Apples",
+          "icon": "Crayon/HorizontalApples.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 212,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 212,
+            "delay": 4
+          }
+        },
+        {
+          "name": "Outro",
+          "icon": "Crayon/Outro.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 224,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 224,
+            "delay": 2
+          }
+        }
+      ]
+    }
+  ]
+}

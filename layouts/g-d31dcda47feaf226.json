@@ -1,0 +1,303 @@
+{
+  "title": "I wanna Bye the Bye",
+  "game": {
+    "title": "I wanna bye the Bye",
+    "archiveId": 8661
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna bye the bye\"",
+  "bosses": [
+    {
+      "name": "Miku",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 139
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 139
+        }
+      ],
+      "attacks": [
+        {
+          "name": "LaLaLa",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 18,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 18
+          }
+        },
+        {
+          "name": "RNG Section 1",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 28,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 28
+          }
+        },
+        {
+          "name": "Gray Split",
+          "icon": "FruitGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 32,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 32
+          }
+        },
+        {
+          "name": "Pattern Bouncing",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39
+          }
+        },
+        {
+          "name": "Lines and Black Ink",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 47.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 47.4
+          }
+        },
+        {
+          "name": "Chorus 1",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 60.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 60.4
+          }
+        },
+        {
+          "name": "Bye-Bye",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 64,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 64
+          }
+        },
+        {
+          "name": "Jumping",
+          "icon": "Kid.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 75,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 75
+          }
+        },
+        {
+          "name": "Purple Circles",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 84,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 84
+          }
+        },
+        {
+          "name": "Chorus 2",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 97,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 97
+          }
+        },
+        {
+          "name": "Monochrome Hierarchy",
+          "icon": "Flandre/BlackCherry.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 129,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 129
+          }
+        },
+        {
+          "name": "Interlude",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 151,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 151
+          }
+        },
+        {
+          "name": "Chorus 3",
+          "icon": "FruitOrange.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 169,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 169
+          }
+        },
+        {
+          "name": "Outro",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 197,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 197
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "title": "I wanna be the !!!ChaosTime!!!",
+  "game": {
+    "title": "I wanna be the !!!ChaosTime!!!",
+    "archiveId": 1882
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the !!!ChaosTime!!!\"",
+  "bosses": [
+    {
+      "name": "ChaosTime",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 149
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 149
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Start",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 6.05,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 6.05
+          }
+        },
+        {
+          "name": "RNG Stuff",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 10,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 10
+          }
+        },
+        {
+          "name": "First pattern",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 13.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 13.5
+          }
+        },
+        {
+          "name": "Yellow apples",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 21,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 21
+          }
+        },
+        {
+          "name": "Before square",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 33.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 33.5
+          }
+        },
+        {
+          "name": "Square",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58.5
+          }
+        },
+        {
+          "name": "Green pattern",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 66,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 66
+          }
+        },
+        {
+          "name": "Square 2",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 82.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 82.7
+          }
+        },
+        {
+          "name": "WTF part",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 104.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 104.7
+          }
+        },
+        {
+          "name": "FPS time",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 120,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 120
+          }
+        }
+      ]
+    }
+  ]
+}

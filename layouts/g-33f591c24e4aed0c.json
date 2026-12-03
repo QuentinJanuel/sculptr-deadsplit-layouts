@@ -1,0 +1,1655 @@
+{
+  "title": "I Wanna Kill The Kamilia 2",
+  "game": {
+    "title": "I Wanna Kill The Kamilia 2",
+    "archiveId": 11501
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna Kill The Kamilia II\"",
+  "bosses": [
+    {
+      "name": "Volcano Zone",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 13
+        }
+      ],
+      "start": [
+        {
+          "type": "GameSave",
+          "room": 13
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Grey Cherry",
+          "icon": "FruitGrey.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 15,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 15
+          }
+        },
+        {
+          "name": "Crazy Spike",
+          "icon": "Flandre/CrazySpike.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 22.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 22.5
+          }
+        },
+        {
+          "name": "Blackjack",
+          "icon": "Volcano/Blackjack.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 32,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 32
+          }
+        },
+        {
+          "name": "Jirachi",
+          "icon": "Volcano/Jirachi.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 43,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 43
+          }
+        },
+        {
+          "name": "???",
+          "icon": "Volcano/Salt.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 50,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 50
+          }
+        },
+        {
+          "name": "Sticky Keys",
+          "icon": "Volcano/StickyKeys.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 56,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 56,
+            "delay": 2.2
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Guy",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 27
+        }
+      ],
+      "start": [
+        {
+          "type": "GameSave",
+          "room": 27,
+          "top": 100
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "TheGuy/GuyFace.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 11.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 11.5
+          }
+        },
+        {
+          "name": "Miku",
+          "icon": "TheGuy/MikuBlack.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 27,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 27
+          }
+        },
+        {
+          "name": "Pokemon",
+          "icon": "TheGuy/Pokemon.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 30,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 30
+          }
+        },
+        {
+          "name": "Bullet Stream",
+          "icon": "TheGuy/YellowBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 34.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 34.5
+          }
+        },
+        {
+          "name": "Space Invaders",
+          "icon": "NextStage/SpaceInvader.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 43.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 43.3
+          }
+        },
+        {
+          "name": "Flandre",
+          "icon": "TheGuy/FlandreBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 50.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 50.7
+          }
+        },
+        {
+          "name": "Gustav",
+          "icon": "TheGuy/GustavEye.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 55,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 55
+          }
+        },
+        {
+          "name": "Bouncing Bullets",
+          "icon": "TheGuy/WhiteBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange TheGuyHP"
+            }
+          ]
+        },
+        {
+          "name": "LUL",
+          "icon": "LUL.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 5,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 5
+          }
+        }
+      ]
+    },
+    {
+      "name": "Influka",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 40
+        }
+      ],
+      "start": [
+        {
+          "type": "GameSave",
+          "room": 40
+        }
+      ],
+      "end": [
+        {
+          "type": "Unsupported",
+          "what": "AddressChange InflukaHP"
+        },
+        {
+          "type": "Room",
+          "value": 44
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "First Attack",
+          "icon": "Influka/PurpleStar.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 6.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 6.6
+          }
+        },
+        {
+          "name": "Monolith and Friends",
+          "icon": "Influka/Monolith.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 13,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 13
+          }
+        },
+        {
+          "name": "Viridian",
+          "icon": "Influka/Viridian.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 24.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 24.7
+          }
+        },
+        {
+          "name": "RNG Bursts",
+          "icon": "Influka/PurpleBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 35.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 35.7
+          }
+        },
+        {
+          "name": "Anime",
+          "icon": "Influka/AnimeStar.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 61.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 61.5
+          }
+        },
+        {
+          "name": "Gravity Pull",
+          "icon": "Influka/Vortex.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 77.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 77.7
+          }
+        },
+        {
+          "name": "God",
+          "icon": "NextStage/Ariel.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 95,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 95
+          }
+        },
+        {
+          "name": "Kill Her Already",
+          "icon": "DansGame.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Geezer",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 63
+        }
+      ],
+      "start": [
+        {
+          "type": "GameSave",
+          "room": 63
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Goombas",
+          "icon": "Geezer/Goomba.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange GoombaFlag"
+            }
+          ]
+        },
+        {
+          "name": "Hammers",
+          "icon": "Geezer/Hammer.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange HammerFlag"
+            }
+          ]
+        },
+        {
+          "name": "Belzeebub",
+          "icon": "Geezer/MaliceBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 20,
+              "from": "self"
+            }
+          ],
+          "bar": {
+            "seconds": 20
+          }
+        },
+        {
+          "name": "Spiders",
+          "icon": "Geezer/Spider.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange SpiderFlag"
+            }
+          ]
+        },
+        {
+          "name": "Fire Spitters",
+          "icon": "Geezer/Octopus.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Unsupported",
+              "what": "AddressChange FireSpitterFlag"
+            }
+          ]
+        },
+        {
+          "name": "Bats",
+          "icon": "Geezer/Bat.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 64
+            }
+          ]
+        },
+        {
+          "name": "Miku",
+          "icon": "Geezer/MikuShade.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "Room",
+              "value": 65
+            }
+          ]
+        },
+        {
+          "name": "Final",
+          "icon": "Geezer/GeezerFace.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 60
+          }
+        }
+      ]
+    },
+    {
+      "name": "Solgryn",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 78
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 79
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Lazers and Bullets",
+          "icon": "Solgryn/GreenBullet.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Hello Ryu",
+          "icon": "Solgryn/Hadoken.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Mario Omnomnom",
+          "icon": "Solgryn/Mario.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Tohou",
+          "icon": "Solgryn/Heart.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Cereal Bombs",
+          "icon": "Solgryn/Cereal.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Sonic",
+          "icon": "Solgryn/Ring.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Rest of the Crew",
+          "icon": "Solgryn/Spider.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Final",
+          "icon": "Solgryn/SolgrynFace.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "The Climb",
+          "icon": "FailFish.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Solgryn 2",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 79
+        }
+      ],
+      "start": [
+        {
+          "type": "GameSave",
+          "room": 27
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "Solgryn/Icicle.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Green Bubbles",
+          "icon": "Solgryn/GreenBubble.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Bullet Weave",
+          "icon": "Solgryn/GreenBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Anime RNG",
+          "icon": "FruitCyan.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Anime Pattern",
+          "icon": "FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Gradius RNG",
+          "icon": "Gradius/Gradius.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "The Choke",
+          "icon": "BibleThump.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gravity Man",
+      "show": [
+        {
+          "type": "Room",
+          "value": 98
+        },
+        {
+          "type": "GameSave",
+          "room": 94,
+          "left": 642,
+          "top": 465
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 98
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Literally Nothing",
+          "icon": "ResidentSleeper.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Dust and Blades",
+          "icon": "GravityMan/Blade.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Waves and Rocks",
+          "icon": "GravityMan/Meteor.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "PEANUTS???",
+          "icon": "GravityMan/Peanut.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Destination",
+      "show": [
+        {
+          "type": "Room",
+          "value": 95
+        },
+        {
+          "type": "GameSave",
+          "room": 94,
+          "top": 465,
+          "right": 158
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 95
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Red",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Blue",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Purple",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Yellow",
+          "icon": "FruitYellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "White",
+          "icon": "Destination/Face.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crimson",
+      "show": [
+        {
+          "type": "Room",
+          "value": 96
+        },
+        {
+          "type": "GameSave",
+          "room": 94,
+          "left": 158,
+          "top": 465,
+          "right": 405
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 96
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Everyone is Alive",
+          "icon": "Crimson/Red.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "One Down",
+          "icon": "Crimson/Yellow.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Two Down",
+          "icon": "Crimson/Blue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Last one",
+          "icon": "Crimson/Green.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nue",
+      "show": [
+        {
+          "type": "Room",
+          "value": 97
+        },
+        {
+          "type": "GameSave",
+          "room": 94,
+          "left": 405,
+          "top": 465,
+          "right": 642
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 97
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Side Bullets",
+          "icon": "Nue/RedBlueBullets.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Red Blobs",
+          "icon": "Nue/RedBlob.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Cards",
+          "icon": "Nue/Cards.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Targeted Balls",
+          "icon": "Nue/BlueBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "UFO",
+          "icon": "Nue/UFO.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Laser Pattern",
+          "icon": "Nue/Laser.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Big Kid",
+      "show": [
+        {
+          "type": "Room",
+          "value": 667
+        },
+        {
+          "type": "GameSave",
+          "room": 94,
+          "bottom": 465
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 667
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "No Bullets",
+          "icon": "KidHead.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Nice Greed",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Downpour",
+          "icon": "BigKid/FruitTwo.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Upstream",
+          "icon": "BigKid/FruitThree.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "BONK",
+          "icon": "BigKid/FruitFour.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Spam It",
+          "icon": "Kappa.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kamilia",
+      "show": [
+        {
+          "type": "Room",
+          "value": 106
+        },
+        {
+          "type": "GameSave",
+          "room": 105
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 106
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "freeze": 2,
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "Kamilia/Bomb.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Yellow",
+          "icon": "Flandre/CrazySpike.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Purple",
+          "icon": "Influka/PurpleStar.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Red",
+          "icon": "KidHead.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Green",
+          "icon": "Solgryn/GreenBubble.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Blue",
+          "icon": "FruitBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kamilia 2",
+      "show": [
+        {
+          "type": "GameSave",
+          "room": 107
+        }
+      ],
+      "start": [
+        {
+          "type": "GameSave",
+          "room": 107
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Bad",
+          "icon": "Kamilia/PurpleBullet.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Worse",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Awful",
+          "icon": "BigKid/FruitFour.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Avoidance: Hard",
+          "icon": "Kamilia/GreenBullet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Avoidance: Easy",
+          "icon": "Kamilia/KamiliaFace.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        },
+        {
+          "name": "Phase 4",
+          "icon": "Kamilia/KamiliaP3.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

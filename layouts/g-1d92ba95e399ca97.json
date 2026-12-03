@@ -1,0 +1,219 @@
+{
+  "title": "I Wanna be the Snow Drive",
+  "game": {
+    "title": "I wanna be the Snow Drive",
+    "archiveId": 6626
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the Snow Drive\"",
+  "bosses": [
+    {
+      "name": "Snow Drive",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 160
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Vertical Fruit",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "BossStart",
+              "delay": 11
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 32.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 32.5
+          }
+        },
+        {
+          "name": "Central Figures",
+          "icon": "FruitLightGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 53,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 53
+          }
+        },
+        {
+          "name": "Green Mayhem",
+          "icon": "NextStage/FruitGreen.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 70.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 70.5
+          }
+        },
+        {
+          "name": "Fruit Rain",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 87.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 87.5
+          }
+        },
+        {
+          "name": "Water World",
+          "icon": "FruitAzure.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 105,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 105
+          }
+        },
+        {
+          "name": "Fountains",
+          "icon": "NextStage/FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 123,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 123
+          }
+        },
+        {
+          "name": "Fruit Bounces",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 139,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 139
+          }
+        },
+        {
+          "name": "Miku",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 156.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 156.5
+          }
+        },
+        {
+          "name": "Windmill",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 174,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 174
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "Flandre/BlackCherry.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 195.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 195.5
+          }
+        }
+      ]
+    }
+  ]
+}

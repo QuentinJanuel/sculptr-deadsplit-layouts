@@ -1,0 +1,207 @@
+{
+  "title": "I wanna Aleph 0",
+  "game": {
+    "title": "I wanna Aleph 0",
+    "archiveId": 1370
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna Aleph 0\"",
+  "bosses": [
+    {
+      "name": "Aleph 0",
+      "show": [
+        {
+          "type": "Room",
+          "value": 4
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 4
+        },
+        {
+          "type": "BossShow"
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "value": 1
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 10.87,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 10.87
+          }
+        },
+        {
+          "name": "Charge",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 25.81,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 25.81
+          }
+        },
+        {
+          "name": "Inversion",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39.8
+          }
+        },
+        {
+          "name": "Spicing it up",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 57.03,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 57.03
+          }
+        },
+        {
+          "name": "Rain",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 71.38,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 71.38
+          }
+        },
+        {
+          "name": "Filler",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 81.26,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 81.26
+          }
+        },
+        {
+          "name": "Burst",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 93.05,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 93.05
+          }
+        },
+        {
+          "name": "The calm before the storm",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 108.45,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 108.45
+          }
+        },
+        {
+          "name": "Final",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 123.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 123.8
+          }
+        }
+      ]
+    }
+  ]
+}

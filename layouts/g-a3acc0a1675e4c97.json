@@ -1,0 +1,246 @@
+{
+  "title": "I Wanna Buy the Crayon",
+  "game": {
+    "title": "I wanna Paradoxx",
+    "archiveId": 12558
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna Paradoxx\"",
+  "bosses": [
+    {
+      "name": "Paradoxx",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 8
+        }
+      ],
+      "end": [
+        {
+          "type": "Room",
+          "value": 9
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Archi",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 19.52,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 19.52
+          }
+        },
+        {
+          "name": "AniMeliodas",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 23.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 23.8
+          }
+        },
+        {
+          "name": "Kenny",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 40.12,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 40.12
+          }
+        },
+        {
+          "name": "El_Zorgo",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 49.92,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 49.92
+          }
+        },
+        {
+          "name": "Rasty",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58.64,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58.64
+          }
+        },
+        {
+          "name": "Algeran",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 76.12,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 76.12
+          }
+        },
+        {
+          "name": "Danil2332",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 84.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 84.8
+          }
+        },
+        {
+          "name": "SUDALV",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 104.44,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 104.44
+          }
+        },
+        {
+          "name": "yoburg",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 113.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 113.2
+          }
+        },
+        {
+          "name": "Redire",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 121.92,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 121.92
+          }
+        },
+        {
+          "name": "igor66ru",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 126.28,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 126.28
+          }
+        },
+        {
+          "name": "fcuk_the_coda",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 152.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 152.5
+          }
+        }
+      ]
+    }
+  ]
+}

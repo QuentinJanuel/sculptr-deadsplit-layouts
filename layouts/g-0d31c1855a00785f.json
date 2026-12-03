@@ -1,0 +1,657 @@
+{
+  "title": "perfect bear",
+  "game": {
+    "title": "I wanna grand of the perfect bear",
+    "archiveId": 10827
+  },
+  "authors": [
+    "Redire"
+  ],
+  "license": "MIT",
+  "source": "DeadSplit v1.0 (Fangame Archive 534)",
+  "bosses": [
+    {
+      "name": "Miku",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 1
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Colored Attacks and Curving",
+          "icon": "FruitPurple.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 34.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 34.5,
+            "delay": 1
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Intro",
+              "icon": "FruitWhite.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 6.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 6.5,
+                "delay": 1
+              }
+            },
+            {
+              "name": "First Tri-Attack",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 16.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 16.5
+              }
+            },
+            {
+              "name": "Fruitfall Flower",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 20,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 20
+              }
+            },
+            {
+              "name": "Purple Ceiling, Lines",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 24.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 24.5
+              }
+            },
+            {
+              "name": "RNG Star",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 34.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 34.5
+              }
+            }
+          ]
+        },
+        {
+          "name": "Patterns and Fireworks",
+          "icon": "FruitRedBlue.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 82.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 82.5
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Double apple line",
+              "icon": "FruitRedBlue.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 36.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 36.5
+              }
+            },
+            {
+              "name": "Bullshit Rays",
+              "icon": "KappaPride.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 39,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 39
+              }
+            },
+            {
+              "name": "Stream, Cell",
+              "icon": "FruitGreen.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 43.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 43.5
+              }
+            },
+            {
+              "name": "First Firework",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 53,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 53
+              }
+            },
+            {
+              "name": "Second Firework",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 63,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 63
+              }
+            },
+            {
+              "name": "WTF",
+              "icon": "FruitGreen.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 72.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 72.5
+              }
+            },
+            {
+              "name": "Lines",
+              "icon": "FruitAzure.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 75,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 75
+              }
+            },
+            {
+              "name": "Fountain",
+              "icon": "FruitOrange.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 79,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 79
+              }
+            },
+            {
+              "name": "White circle",
+              "icon": "FruitWhite.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 82.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 82.5
+              }
+            }
+          ]
+        },
+        {
+          "name": "Patterns and Darkness",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 128,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 128
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Second Four-Attack",
+              "icon": "FruitYellow.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 92,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 92
+              }
+            },
+            {
+              "name": "Pattern",
+              "icon": "FruitPurple.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 102,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 102
+              }
+            },
+            {
+              "name": "Cells",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 111,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 111
+              }
+            },
+            {
+              "name": "Drop down",
+              "display": "Vertical Walls",
+              "icon": "FruitViolet.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 116,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 116
+              }
+            },
+            {
+              "name": "Big white apple",
+              "icon": "FruitWhite.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 128,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 128
+              }
+            }
+          ]
+        },
+        {
+          "name": "Final Reading Test",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 185,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 185,
+            "delay": 2
+          },
+          "hidden": true,
+          "attacks": [
+            {
+              "name": "Explosions and Ray",
+              "icon": "FruitCyan.png",
+              "start": [
+                {
+                  "type": "ParentStart"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 136,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 136,
+                "delay": 2
+              }
+            },
+            {
+              "name": "Spiral",
+              "icon": "FruitAzure.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 140,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 140
+              }
+            },
+            {
+              "name": "Explosions, Head Spiral",
+              "icon": "FruitOrange.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 144,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 144
+              }
+            },
+            {
+              "name": "Circular Pattern",
+              "icon": "FruitWhite.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 153.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 153.5
+              }
+            },
+            {
+              "name": "Stream, RNG and Lines",
+              "icon": "FruitGreen.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 161,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 161
+              }
+            },
+            {
+              "name": "Fruitfall",
+              "icon": "FruitFive.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 164,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 164
+              }
+            },
+            {
+              "name": "Last Outburst",
+              "icon": "FruitAzure.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 168.5,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 168.5
+              }
+            },
+            {
+              "name": "Final Tri-Attack",
+              "icon": "FruitBlue.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 179,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 179
+              }
+            },
+            {
+              "name": "FUCKJ YOU",
+              "icon": "FruitRed.png",
+              "start": [
+                {
+                  "type": "PrevAttackEnd"
+                }
+              ],
+              "end": [
+                {
+                  "type": "TimePassed",
+                  "seconds": 182,
+                  "from": "boss"
+                }
+              ],
+              "bar": {
+                "end": 182
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "title": "I Wanna Appreciate Meteor Stream",
+  "game": {
+    "title": "I wanna break Things into Pieces",
+    "archiveId": 8594
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna break Things into Pieces\"",
+  "bosses": [
+    {
+      "name": "Pieces",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 150
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Grey Intro",
+          "icon": "FruitGrey.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 25.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 25.5,
+            "delay": 4
+          }
+        },
+        {
+          "name": "Multi Burst",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 36,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 36
+          }
+        },
+        {
+          "name": "Star Trigger",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 45,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 45
+          }
+        },
+        {
+          "name": "Water Borders",
+          "icon": "FruitWhite.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 64,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 64
+          }
+        },
+        {
+          "name": "Blue Bounces",
+          "icon": "FruitAzure.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 88,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 88
+          }
+        },
+        {
+          "name": "Vertical Streams",
+          "icon": "FruitRed.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 102,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 102
+          }
+        },
+        {
+          "name": "Spooky Grey",
+          "icon": "FruitLightGrey.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 120.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 120.7
+          }
+        },
+        {
+          "name": "Rotten Miku",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 147.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 147.4
+          }
+        },
+        {
+          "name": "Squares",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 164.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 164.5
+          }
+        },
+        {
+          "name": "Zoomed Triggers",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 178.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 178.7
+          }
+        },
+        {
+          "name": "Portals",
+          "icon": "Warp.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 206,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 206
+          }
+        },
+        {
+          "name": "Giant Fruit",
+          "icon": "FruitFive.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 240,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 240
+          }
+        }
+      ]
+    }
+  ]
+}

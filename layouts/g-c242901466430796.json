@@ -1,0 +1,245 @@
+{
+  "title": "I wanna Touch the Entrance",
+  "game": {
+    "title": "I wanna touch the Entrance",
+    "archiveId": 14141
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna Touch the Entrance\"",
+  "bosses": [
+    {
+      "name": "Entrance",
+      "show": [
+        {
+          "type": "Room",
+          "value": 160
+        },
+        {
+          "type": "Room",
+          "value": 161
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 161
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Begin",
+          "icon": "TTEntrance/Begin.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 13,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 13
+          }
+        },
+        {
+          "name": "Zig Zags",
+          "icon": "TTEntrance/R&Y.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 23,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 23
+          }
+        },
+        {
+          "name": "Double Trouble",
+          "icon": "TTEntrance/Bouncing&RNG.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 34,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 34
+          }
+        },
+        {
+          "name": "Try Read This :)",
+          "icon": "TTEntrance/Bouncing&RNG.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 45,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 45
+          }
+        },
+        {
+          "name": "Leehe Curving",
+          "icon": "TTEntrance/Leehe_curving.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 55,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 55
+          }
+        },
+        {
+          "name": "MingLeeHe",
+          "icon": "TTEntrance/RNG&LC.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 66,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 66
+          }
+        },
+        {
+          "name": "Twice the Fun and Speed",
+          "icon": "TTEntrance/FUN.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 77,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 77
+          }
+        },
+        {
+          "name": "This is...",
+          "icon": "TTEntrance/HollowCherry.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 82,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 82
+          }
+        },
+        {
+          "name": "Not This Time",
+          "icon": "KidHead.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 87,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 87
+          }
+        },
+        {
+          "name": "Here We Go",
+          "icon": "TTEntrance/HollowCherry.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 93,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 93
+          }
+        },
+        {
+          "name": "Choke",
+          "icon": "NotLikeThis.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 4.8
+          }
+        }
+      ]
+    }
+  ]
+}

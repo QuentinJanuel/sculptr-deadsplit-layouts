@@ -1,0 +1,238 @@
+{
+  "title": "I Wanna Be The Calamity Fortune",
+  "game": {
+    "title": "I wanna be the Calamity Fortune",
+    "archiveId": 2657
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I Wanna Be The Calamity Fortune\"",
+  "bosses": [
+    {
+      "name": "Luck Check",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 150
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 12,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 12
+          }
+        },
+        {
+          "name": "Curving Purgatory",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 21.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 21.9
+          }
+        },
+        {
+          "name": "Waves and Pattern",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 37.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 37.5
+          }
+        },
+        {
+          "name": "Luck Check 1",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 47,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 47
+          }
+        },
+        {
+          "name": "Bouncing",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 57.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 57.9
+          }
+        },
+        {
+          "name": "The Shower",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 77,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 77
+          }
+        },
+        {
+          "name": "Luck Check 2",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 81.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 81.9
+          }
+        },
+        {
+          "name": "Purple",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 89,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 89
+          }
+        },
+        {
+          "name": "Platform Intro",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 102.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 102.2
+          }
+        },
+        {
+          "name": "RNG + Lovetrap",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 121.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 121.5
+          }
+        },
+        {
+          "name": "FUCK YOU",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 135,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 135
+          }
+        }
+      ]
+    }
+  ]
+}

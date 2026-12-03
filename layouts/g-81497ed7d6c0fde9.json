@@ -1,0 +1,246 @@
+{
+  "title": "The REAL JRocker Area",
+  "game": {
+    "title": "The REAL JRocker Area",
+    "archiveId": 16270
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"The REAL JRocker Area\"",
+  "bosses": [
+    {
+      "name": "Realest JRocker Area",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 15
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 15
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 20.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 20.3
+          }
+        },
+        {
+          "name": "Killer Trail",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 39.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 39.7
+          }
+        },
+        {
+          "name": "Super Hexagon",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 49.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 49.1
+          }
+        },
+        {
+          "name": "Hexagoner",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 58.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 58.8
+          }
+        },
+        {
+          "name": "Asteroid Field",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 68.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 68.2
+          }
+        },
+        {
+          "name": "From All Sides They Come",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 87.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 87.7
+          }
+        },
+        {
+          "name": "Pretty Circle",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 97.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 97.3
+          }
+        },
+        {
+          "name": "Double Up",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 106.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 106.9
+          }
+        },
+        {
+          "name": "Hexagonest",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 116.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 116.5
+          }
+        },
+        {
+          "name": "Hyper Hexagon",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 126.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 126.1
+          }
+        },
+        {
+          "name": "Asteroid Field 2: The Movie",
+          "icon": "FruitPink.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 147.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 147.1
+          }
+        }
+      ]
+    }
+  ]
+}

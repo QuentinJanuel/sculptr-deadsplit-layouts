@@ -1,0 +1,430 @@
+{
+  "title": "I wanna Happy Mid-autumn Festival",
+  "game": {
+    "title": "I wanna Happy Mid-autumn Festival",
+    "archiveId": 10896
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna Happy Mid-autumn Festival\"",
+  "bosses": [
+    {
+      "name": "Happy Mid-autumn Festival",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 14
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 14,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 14
+          }
+        },
+        {
+          "name": "Clouds",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 24,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 24
+          }
+        },
+        {
+          "name": "Patterns",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 36,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 36
+          }
+        },
+        {
+          "name": "RNG Square",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 46,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 46
+          }
+        },
+        {
+          "name": "The Circle",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 53,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 53
+          }
+        },
+        {
+          "name": "Flower Spiral",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 68,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 68
+          }
+        },
+        {
+          "name": "Slow Rainbow",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 80,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 80
+          }
+        },
+        {
+          "name": "Sun Fountain",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 86,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 86
+          }
+        },
+        {
+          "name": "Rain",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 91,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 91
+          }
+        },
+        {
+          "name": "Snow",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 102,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 102
+          }
+        },
+        {
+          "name": "Spinning Square",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 111,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 111
+          }
+        },
+        {
+          "name": "Heart",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 115,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 115
+          }
+        },
+        {
+          "name": "Smol Burst",
+          "icon": "ResidentSleeper.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 124,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 124
+          }
+        },
+        {
+          "name": "3D",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 133,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 133
+          }
+        },
+        {
+          "name": "Flower Burst",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 147,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 147
+          }
+        },
+        {
+          "name": "Geometry",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 169,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 169
+          }
+        },
+        {
+          "name": "Stars",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 180,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 180
+          }
+        },
+        {
+          "name": "Night Flower",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 191,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 191
+          }
+        },
+        {
+          "name": "Rainbow Spiral",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 199,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 199
+          }
+        },
+        {
+          "name": "Triangle Burst",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 203,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 203
+          }
+        },
+        {
+          "name": "Flower Circle",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 218,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 218
+          }
+        },
+        {
+          "name": "Final",
+          "icon": "Warp.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 227,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 227
+          }
+        }
+      ]
+    }
+  ]
+}

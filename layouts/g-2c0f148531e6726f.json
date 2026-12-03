@@ -1,0 +1,174 @@
+{
+  "title": "I Wanna Appreciate Meteor Stream",
+  "game": {
+    "title": "I wanna be the Fish",
+    "archiveId": 3686
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the Fish\"",
+  "bosses": [
+    {
+      "name": "Fish",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 164
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 19.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 19.9,
+            "delay": 0.6
+          }
+        },
+        {
+          "name": "Blue Bullets",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 29.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 29.3
+          }
+        },
+        {
+          "name": "Arrow Pattern",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 37.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 37.5
+          }
+        },
+        {
+          "name": "Snow",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 54,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 54
+          }
+        },
+        {
+          "name": "Green Circles",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 62.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 62.7
+          }
+        },
+        {
+          "name": "Corners",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 73.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 73.9
+          }
+        },
+        {
+          "name": "Pre Final",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 90.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 90.5
+          }
+        },
+        {
+          "name": "Final",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 107.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 107.2
+          }
+        }
+      ]
+    }
+  ]
+}

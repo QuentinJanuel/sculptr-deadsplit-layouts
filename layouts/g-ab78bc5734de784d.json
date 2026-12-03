@@ -1,0 +1,314 @@
+{
+  "title": "I wanna tear it",
+  "game": {
+    "title": "I wanna Tear it",
+    "archiveId": 13975
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna tear it\"",
+  "bosses": [
+    {
+      "name": "Tear It",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 153
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Intro",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 9.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 9.8
+          }
+        },
+        {
+          "name": "Orbs 1",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 15,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 15
+          }
+        },
+        {
+          "name": "Orbs 2",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 20.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 20.3
+          }
+        },
+        {
+          "name": "Falling Kunai",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 29.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 29.3
+          }
+        },
+        {
+          "name": "BENZEN",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 30.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 30.6
+          }
+        },
+        {
+          "name": "Curving",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 35.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 35.8
+          }
+        },
+        {
+          "name": "Patterns",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 43.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 43.6
+          }
+        },
+        {
+          "name": "RNG Spray",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 48.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 48.8
+          }
+        },
+        {
+          "name": "Red/Blue Zoom",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 69.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 69.5
+          }
+        },
+        {
+          "name": "Orbs 3",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 74.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 74.7
+          }
+        },
+        {
+          "name": "Orbs 4",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 80,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 80
+          }
+        },
+        {
+          "name": "Orbs 5",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 85.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 85.1
+          }
+        },
+        {
+          "name": "Orbs 6",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 87.831,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 87.831
+          }
+        },
+        {
+          "name": "Aiming",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 90.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 90.6
+          }
+        },
+        {
+          "name": "Tunnel Zone",
+          "icon": "FruitViolet.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 105,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 105
+          }
+        }
+      ]
+    }
+  ]
+}

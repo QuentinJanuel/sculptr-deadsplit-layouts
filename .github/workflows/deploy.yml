@@ -1,0 +1,45 @@
+name: Deploy
+
+# Publishes main to Cloudflare Pages (https://sculptr-deadsplit-layouts.pages.dev). Needs the
+# repository secrets CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_KEY (an API token that can edit Pages);
+# without them it skips, and says so.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: deploy
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Cloudflare secrets
+        id: secrets
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Not deployed: add the CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_KEY secrets to deploy."
+          fi
+      - if: steps.secrets.outputs.ready
+        uses: actions/checkout@v4
+      - if: steps.secrets.outputs.ready
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - if: steps.secrets.outputs.ready
+        run: npm ci
+      - if: steps.secrets.outputs.ready
+        run: npm run check
+      - if: steps.secrets.outputs.ready
+        run: npm run deploy

@@ -1,0 +1,248 @@
+{
+  "title": "I wanna call me it",
+  "game": {
+    "title": "I wanna call me it.",
+    "archiveId": 8674
+  },
+  "authors": [
+    "Redire"
+  ],
+  "license": "MIT",
+  "source": "DeadSplit v1.0 (Fangame Archive 534)",
+  "bosses": [
+    {
+      "name": "Call me it (500 tortures)",
+      "show": [
+        {
+          "type": "Room",
+          "value": 216
+        },
+        {
+          "type": "Room",
+          "value": 166
+        }
+      ],
+      "start": [
+        {
+          "type": "Room",
+          "value": 166
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Long Start",
+          "icon": "ResidentSleeper.png",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 32.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 32.7
+          }
+        },
+        {
+          "name": "Burst Phase",
+          "icon": "CallMeIt/Lily.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 48.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 48.5
+          }
+        },
+        {
+          "name": "Read This Properly",
+          "icon": "ThinkingFace.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 64.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 64.6
+          }
+        },
+        {
+          "name": "Red Spheres",
+          "icon": "NotLikeThis.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 79.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 79.2
+          }
+        },
+        {
+          "name": "Readble Dots",
+          "icon": "CallMeIt/YouDied.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 94.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 94.7
+          }
+        },
+        {
+          "name": "Stop! Prepare!",
+          "icon": "CallMeIt/Arrows.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 109.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 109.2
+          }
+        },
+        {
+          "name": "Left-Right Walls",
+          "icon": "CallMeIt/ONEPLAYGEL.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 125.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 125.7
+          }
+        },
+        {
+          "name": "UH-UH",
+          "icon": "CallMeIt/BigPortals.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 141.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 141.4
+          }
+        },
+        {
+          "name": "Coins",
+          "icon": "Coin.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 156.1,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 156.1
+          }
+        },
+        {
+          "name": "DaburyuXLily",
+          "icon": "WutFace.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 177,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 177
+          }
+        },
+        {
+          "name": "IWBTBurst v2.0",
+          "icon": "CallMeIt/CallMeIt.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "GameSave"
+            }
+          ],
+          "bar": {
+            "seconds": 22
+          }
+        }
+      ]
+    }
+  ]
+}

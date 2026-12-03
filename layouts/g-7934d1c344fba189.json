@@ -1,0 +1,228 @@
+{
+  "title": "VOX Diamond",
+  "game": {
+    "title": "VOX Diamond",
+    "archiveId": 16501
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"VOX Diamond\"",
+  "bosses": [
+    {
+      "name": "VOX Diamond",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 150
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [],
+      "attacks": [
+        {
+          "name": "Star",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 10,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 10
+          }
+        },
+        {
+          "name": "Bullet Shower",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 19.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 19.7
+          }
+        },
+        {
+          "name": "Sideway Shower",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 29,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 29
+          }
+        },
+        {
+          "name": "Bouncing",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 43.4,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 43.4
+          }
+        },
+        {
+          "name": "Spinning Oval",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 53,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 53
+          }
+        },
+        {
+          "name": "Bouncing 2",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 73.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 73.2
+          }
+        },
+        {
+          "name": "Booming Line",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 83.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 83.2
+          }
+        },
+        {
+          "name": "Bending Right",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 92.8,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 92.8
+          }
+        },
+        {
+          "name": "Crossing Madness",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 103.2,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 103.2
+          }
+        },
+        {
+          "name": "Shapes",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 112,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 112
+          }
+        },
+        {
+          "name": "Final Shower",
+          "icon": "DansGame.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 121.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 121.3
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "title": "I wanna be the Destruction State",
+  "game": {
+    "title": "I wanna be the Destruction State",
+    "archiveId": 3109
+  },
+  "authors": [],
+  "source": "Deadsplit collection by popop614 (Fangame Archive 535), folder \"I wanna be the Destruction State\"",
+  "bosses": [
+    {
+      "name": "Destruction State",
+      "show": [],
+      "start": [
+        {
+          "type": "Room",
+          "value": 150
+        },
+        {
+          "type": "GameRestart"
+        }
+      ],
+      "end": [
+        {
+          "type": "AllAttacksClear"
+        }
+      ],
+      "abort": [
+        {
+          "type": "Room",
+          "exclude": 150
+        }
+      ],
+      "attacks": [
+        {
+          "name": "Intro Nonsense",
+          "start": [
+            {
+              "type": "BossStart"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 20.45,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 20.45
+          }
+        },
+        {
+          "name": "Mean Arrows",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 29.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 29.7
+          }
+        },
+        {
+          "name": "The Fall",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 49.9,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 49.9
+          }
+        },
+        {
+          "name": "Purple 1",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 59.6,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 59.6
+          }
+        },
+        {
+          "name": "Jump Or Die",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 64.7,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 64.7
+          }
+        },
+        {
+          "name": "Walk Or Die",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 69.5,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 69.5
+          }
+        },
+        {
+          "name": "Choke And Die",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 74.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 74.3
+          }
+        },
+        {
+          "name": "The Shower",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 79.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 79.3
+          }
+        },
+        {
+          "name": "Falling Bursts",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 84,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 84
+          }
+        },
+        {
+          "name": "Here We Go Again",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 89.3,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 89.3
+          }
+        },
+        {
+          "name": "Disgusting Arrows",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 99,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 99
+          }
+        },
+        {
+          "name": "Why, Blue?",
+          "icon": "RevKidHead.png",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 109,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 109
+          }
+        },
+        {
+          "name": "Disaster Blaster",
+          "start": [
+            {
+              "type": "PrevAttackEnd"
+            }
+          ],
+          "end": [
+            {
+              "type": "TimePassed",
+              "seconds": 114,
+              "from": "boss"
+            }
+          ],
+          "bar": {
+            "end": 114
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+The layout format and tools/convert.ts follow DeadSplit, a death counter and boss attack splitter
+for I Wanna fangames, by Alexey Nikiforov a.k.a. Redire. DeadSplit's Readme thanks Danil2332,
+IWBTB_Hype, Rasty and SUDALV for layouts and testing, and Kamilia for help with 1.50 integration.
+
+The layouts whose "source" is DeadSplit v1.0 (Fangame Archive 534) are DeadSplit's own, and so are
+the icons they use; they are under DeadSplit's licence:
+
+Copyright (c) 2017 Alexey Nikiforov a.k.a. Redire
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The other layouts and icons come from the DeadSplit community, by way of the "Deadsplit collection
+by popop614" (Fangame Archive 535), which names no author and states no licence for them. Each
+layout's "source" field says which folder it came from. Authors who want a layout removed or
+credited differently: open an issue or a pull request.
